@@ -1,0 +1,1450 @@
+<!doctype html>
+<html lang="bn">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="dark">
+<link rel="icon" href="data:,">
+<title>Bengal2Germany — জার্মান পরীক্ষা টেস্ট A1–B2</title>
+<meta name="description" content="A1, A2, B1, B2 — ১০০ নম্বরের জার্মান অনুশীলন পরীক্ষা। প্রতিবার নতুন প্রশ্ন, সম্পূর্ণ FREE।">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+Da+2:wght@500;600;700;800&family=Hind+Siliguri:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --navy:#081426; --navy2:#0b1f3a; --navy3:#10294d; --card:#0e2444;
+  --gold:#d4af37; --gold2:#f5c542; --gold-soft:rgba(212,175,55,.14);
+  --ink:#f4f1e6; --muted:#b9c4d6; --line:rgba(212,175,55,.28);
+  --paper:#fffdf6; --paper-ink:#16233a; --paper-muted:#5a6a82;
+  --green:#2e9e6b; --red:#d9534f; --amber:#e8a13a;
+  --radius:18px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0; color:var(--ink);
+  font-family:"Hind Siliguri",system-ui,sans-serif;
+  background:
+    radial-gradient(900px 500px at 85% -5%, rgba(212,175,55,.16), transparent 60%),
+    radial-gradient(800px 600px at -10% 30%, rgba(38,84,150,.35), transparent 60%),
+    linear-gradient(180deg,var(--navy) 0%,var(--navy2) 55%,var(--navy) 100%);
+  min-height:100vh;
+  padding-bottom:max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px));
+}
+h1,h2,h3,.display{font-family:"Baloo Da 2","Hind Siliguri",sans-serif;line-height:1.25}
+button{font-family:inherit;cursor:pointer;min-height:44px}
+input{font-family:inherit}
+.wrap{max-width:1080px;margin:0 auto;padding:0 18px}
+.flagbar{height:6px;background:linear-gradient(90deg,#111 0 33.3%,#dd0000 33.3% 66.6%,#ffce00 66.6% 100%)}
+.topbar{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:16px 0 4px;flex-wrap:wrap}
+.brand{display:flex;align-items:center;gap:12px}
+.brand-mark{width:48px;height:48px;border-radius:14px;background:linear-gradient(145deg,var(--gold2),#a87f14);color:#231a02;display:grid;place-items:center;font-family:"Baloo Da 2";font-weight:800;font-size:19px;box-shadow:0 8px 22px rgba(212,175,55,.35)}
+.brand-name{font-family:"Baloo Da 2";font-weight:800;font-size:21px;letter-spacing:.2px}
+.brand-name span{color:var(--gold2)}
+.brand-sub{font-size:13px;color:var(--muted);margin-top:-3px}
+.free-pill{background:var(--gold-soft);border:1px solid var(--line);color:var(--gold2);border-radius:999px;padding:7px 14px;font-weight:700;font-size:14px}
+.hero{padding:34px 0 8px;display:grid;grid-template-columns:1.25fr .75fr;gap:28px;align-items:center}
+.namaskar{color:var(--gold2);font-weight:700;font-size:17px}
+.hero h1{font-size:clamp(32px,5.4vw,54px);margin:8px 0 12px;font-weight:800}
+.hero h1 .gold{color:var(--gold2)}
+.hero p.lead{font-size:18px;color:var(--muted);line-height:1.75;margin:0 0 20px}
+.hero-stats{display:flex;gap:10px;flex-wrap:wrap}
+.stat{background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.1);border-radius:14px;padding:10px 16px;text-align:center;min-width:104px}
+.stat b{display:block;font-size:22px;color:var(--gold2);font-family:"Baloo Da 2"}
+.stat span{font-size:13px;color:var(--muted)}
+.benchmark{background:linear-gradient(160deg,var(--navy3),#0a1c36);border:1px solid var(--line);border-radius:22px;padding:24px;box-shadow:0 24px 50px rgba(0,0,0,.35)}
+.benchmark h3{margin:0 0 6px;font-size:20px}
+.benchmark p{color:var(--muted);line-height:1.7;margin:6px 0}
+.bench-row{display:flex;align-items:center;gap:14px;margin:16px 0}
+.bench-num{font-family:"Baloo Da 2";font-weight:800;font-size:40px;color:var(--gold2);white-space:nowrap}
+.bench-arrow{font-size:26px;color:var(--gold)}
+.bench-bar{height:12px;border-radius:99px;background:rgba(255,255,255,.12);overflow:hidden;margin:8px 0 4px}
+.bench-fill{height:100%;border-radius:99px;background:linear-gradient(90deg,#a87f14,var(--gold2))}
+.bench-labels{display:flex;justify-content:space-between;font-size:12.5px;color:var(--muted)}
+.section{padding:34px 0 6px}
+.section h2{font-size:clamp(24px,3.6vw,32px);margin:0 0 6px}
+.section .sub{color:var(--muted);margin:0 0 20px;line-height:1.7}
+.level-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.level-card{text-align:left;background:linear-gradient(165deg,rgba(255,255,255,.06),rgba(255,255,255,.02));border:2px solid rgba(255,255,255,.12);border-radius:var(--radius);padding:20px 18px;color:var(--ink);transition:border-color .15s,transform .15s;position:relative;width:100%}
+.level-card:hover{border-color:rgba(212,175,55,.6)}
+.level-card.selected{border-color:var(--gold);background:linear-gradient(165deg,rgba(212,175,55,.18),rgba(212,175,55,.05));box-shadow:0 14px 34px rgba(0,0,0,.35)}
+.level-card .lv{font-family:"Baloo Da 2";font-size:38px;font-weight:800;color:var(--gold2)}
+.level-card .lv-name{font-weight:700;font-size:17px;margin:2px 0 6px}
+.level-card p{color:var(--muted);font-size:14.5px;line-height:1.65;margin:0 0 12px}
+.level-card .meta{font-size:13.5px;color:var(--ink);display:flex;gap:8px;flex-wrap:wrap}
+.level-card .meta span{background:rgba(255,255,255,.08);border-radius:99px;padding:3px 10px}
+.level-check{position:absolute;top:14px;right:14px;width:28px;height:28px;border-radius:50%;border:2px solid rgba(255,255,255,.3);display:grid;place-items:center;font-size:15px;color:#231a02;font-weight:800}
+.level-card.selected .level-check{background:var(--gold2);border-color:var(--gold2)}
+.start-panel{margin-top:18px;background:var(--paper);color:var(--paper-ink);border-radius:22px;padding:26px;box-shadow:0 24px 50px rgba(0,0,0,.35)}
+.start-panel h3{margin:0 0 4px;font-size:23px}
+.start-panel .detail{color:var(--paper-muted);line-height:1.7;margin:0 0 16px}
+.topics{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:18px}
+.topics span{background:#f3ead2;border:1px solid #e4d5a8;color:#6b5410;border-radius:99px;padding:4px 12px;font-size:14px;font-weight:600}
+.start-row{display:grid;grid-template-columns:1fr auto;gap:14px;align-items:end}
+.field label{display:block;font-weight:700;margin-bottom:6px}
+.field input{width:100%;padding:13px 16px;border:2px solid #d9dee8;border-radius:12px;font-size:17px;background:#fff;color:var(--paper-ink)}
+.field input:focus{outline:none;border-color:var(--gold)}
+.btn-gold{background:linear-gradient(145deg,var(--gold2),#c39a1d);color:#231a02;border:none;border-radius:14px;padding:15px 30px;font-size:19px;font-weight:800;font-family:"Baloo Da 2";box-shadow:0 12px 26px rgba(195,154,29,.4);white-space:nowrap}
+.btn-gold:hover{filter:brightness(1.06)}
+.btn-ghost{background:transparent;border:2px solid var(--line);color:var(--gold2);border-radius:14px;padding:13px 24px;font-size:17px;font-weight:700}
+.btn-ghost:hover{background:var(--gold-soft)}
+.btn-light{background:#fff;border:2px solid #d9dee8;color:var(--paper-ink);border-radius:12px;padding:12px 22px;font-size:16.5px;font-weight:700}
+.rules{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.rule{background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.1);border-radius:var(--radius);padding:20px}
+.rule .ico{font-size:28px}
+.rule h3{margin:8px 0 6px;font-size:19px}
+.rule p{color:var(--muted);line-height:1.7;margin:0;font-size:15px}
+.marks-table{width:100%;border-collapse:collapse;background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.1);border-radius:var(--radius);overflow:hidden}
+.marks-table th,.marks-table td{padding:13px 16px;text-align:left;border-bottom:1px solid rgba(255,255,255,.08)}
+.marks-table th{color:var(--gold2);font-family:"Baloo Da 2"}
+.marks-table tr:last-child td{border-bottom:none;font-weight:700}
+.caution{margin:34px 0 8px;background:rgba(217,83,79,.12);border:1.5px solid rgba(217,83,79,.55);border-radius:var(--radius);padding:18px 22px;line-height:1.75;font-size:16.5px}
+.caution b{color:#ff9d99}
+footer{padding:30px 0 44px;text-align:center;color:var(--muted);line-height:1.8}
+footer .creator{font-family:"Baloo Da 2";font-size:19px;color:var(--ink)}
+footer .creator span{color:var(--gold2)}
+/* Exam */
+.exam-top{position:sticky;top:0;z-index:20;background:rgba(8,20,38,.94);backdrop-filter:blur(8px);border-bottom:1px solid var(--line);padding:12px 0}
+.exam-top-in{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.exam-level{font-family:"Baloo Da 2";font-weight:800;font-size:20px}
+.exam-level span{color:var(--gold2)}
+.timer{font-family:"Baloo Da 2";font-weight:800;font-size:21px;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.15);padding:5px 16px;border-radius:99px}
+.timer.low{color:#ff9d99;border-color:rgba(217,83,79,.7)}
+.answered-count{color:var(--muted);font-weight:600}
+.btn-submit{background:linear-gradient(145deg,var(--gold2),#c39a1d);color:#231a02;border:none;border-radius:12px;padding:11px 22px;font-weight:800;font-size:16.5px;font-family:"Baloo Da 2"}
+.progress{height:9px;background:rgba(255,255,255,.12);border-radius:99px;overflow:hidden;margin:18px 0 16px}
+.progress-fill{height:100%;background:linear-gradient(90deg,#a87f14,var(--gold2));border-radius:99px;transition:width .25s}
+.exam-grid{display:grid;grid-template-columns:1fr 250px;gap:18px;align-items:start;padding-bottom:40px}
+.q-card{background:var(--paper);color:var(--paper-ink);border-radius:22px;padding:28px;box-shadow:0 24px 50px rgba(0,0,0,.35)}
+.q-tags{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:14px}
+.q-tag{background:#f3ead2;border:1px solid #e4d5a8;color:#6b5410;border-radius:99px;padding:3px 12px;font-size:13.5px;font-weight:700}
+.q-tag.plain{background:#eef1f7;border-color:#d9dee8;color:var(--paper-muted)}
+.passage{background:#f6f8fc;border:1.5px solid #dde4f0;border-radius:14px;padding:16px 18px;margin-bottom:18px;line-height:1.75;font-size:16.5px}
+.passage h4{margin:0 0 6px;font-family:"Baloo Da 2";font-size:17px;color:#274b7a}
+.passage p{margin:0;white-space:pre-line}
+.q-instruction{color:var(--paper-muted);font-size:15px;margin:0 0 6px}
+.q-stem{font-size:clamp(20px,3vw,25px);font-weight:700;line-height:1.55;margin:0 0 20px}
+.options{display:grid;gap:11px}
+.opt{display:flex;align-items:center;gap:14px;text-align:left;width:100%;background:#fff;border:2px solid #d9dee8;border-radius:14px;padding:14px 16px;font-size:17.5px;color:var(--paper-ink);line-height:1.5;transition:border-color .12s,background .12s}
+.opt:hover{border-color:var(--gold)}
+.opt .letter{flex:0 0 34px;width:34px;height:34px;border-radius:50%;background:#eef1f7;display:grid;place-items:center;font-weight:800;font-family:"Baloo Da 2";font-size:15px}
+.opt.chosen{border-color:var(--gold);background:#fdf6dd}
+.opt.chosen .letter{background:var(--gold2);color:#231a02}
+.q-nav{display:flex;justify-content:space-between;gap:10px;margin-top:22px;flex-wrap:wrap}
+.q-nav .spacer{flex:1}
+.btn-flag{background:#fff;border:2px solid #d9dee8;border-radius:12px;padding:12px 18px;font-weight:700;font-size:15.5px;color:var(--paper-ink)}
+.btn-flag.on{border-color:var(--amber);background:#fdf3e0;color:#8a5a08}
+.palette{background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.12);border-radius:var(--radius);padding:18px}
+.palette h3{margin:0 0 12px;font-size:17px}
+.palette-grid{display:grid;grid-template-columns:repeat(5,1fr);gap:7px}
+.pal-btn{height:40px;border-radius:10px;border:1.5px solid rgba(255,255,255,.22);background:transparent;color:var(--ink);font-weight:700;font-size:14.5px;position:relative;padding:0}
+.pal-btn.done{background:rgba(46,158,107,.85);border-color:transparent;color:#fff}
+.pal-btn.current{outline:2.5px solid var(--gold2);outline-offset:1px}
+.pal-btn.flagged::after{content:"⚑";position:absolute;top:-7px;right:-3px;font-size:11px;color:var(--amber)}
+.palette-legend{margin-top:14px;font-size:13.5px;color:var(--muted);line-height:1.9}
+.dot{display:inline-block;width:12px;height:12px;border-radius:4px;vertical-align:-1px;margin-right:6px}
+/* Result */
+.result-hero{text-align:center;padding:38px 0 8px}
+.score-ring{width:196px;height:196px;margin:0 auto 10px;position:relative}
+.score-ring svg{transform:rotate(-90deg)}
+.score-center{position:absolute;inset:0;display:grid;place-content:center;text-align:center}
+.score-center b{font-family:"Baloo Da 2";font-size:52px;line-height:1;color:var(--gold2)}
+.score-center span{color:var(--muted);font-size:15px}
+.verdict{font-size:clamp(24px,4vw,34px);margin:8px 0 6px}
+.verdict-sub{color:var(--muted);font-size:17.5px;line-height:1.75;max-width:680px;margin:0 auto}
+.result-meta{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin:22px 0}
+.result-meta .stat{flex:1 1 118px;max-width:190px}
+.result-actions{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin:8px 0 6px}
+.breakdown{background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.12);border-radius:var(--radius);padding:24px;margin-top:26px}
+.breakdown h3{margin:0 0 16px;font-size:20px}
+.bd-row{display:grid;grid-template-columns:190px 1fr 86px;gap:14px;align-items:center;margin-bottom:13px}
+.bd-row .bd-name{font-weight:600}
+.bd-bar{height:13px;background:rgba(255,255,255,.12);border-radius:99px;overflow:hidden}
+.bd-fill{height:100%;border-radius:99px;background:linear-gradient(90deg,#a87f14,var(--gold2))}
+.bd-score{text-align:right;font-weight:700;color:var(--gold2)}
+.scale{display:grid;grid-template-columns:repeat(5,1fr);gap:9px;margin-top:20px}
+.scale div{border-radius:12px;padding:12px 10px;text-align:center;font-size:13.5px;line-height:1.55;background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.1);color:var(--muted)}
+.scale div b{display:block;font-size:16px;color:var(--ink);font-family:"Baloo Da 2"}
+.scale div.hit{border-color:var(--gold);background:var(--gold-soft);color:var(--ink)}
+.review-filters{display:flex;gap:9px;flex-wrap:wrap;margin:26px 0 16px}
+.filter-btn{background:transparent;border:2px solid rgba(255,255,255,.22);color:var(--ink);border-radius:99px;padding:9px 20px;font-weight:700;font-size:15.5px}
+.filter-btn.on{border-color:var(--gold);background:var(--gold-soft);color:var(--gold2)}
+.review-item{background:var(--paper);color:var(--paper-ink);border-radius:16px;padding:20px 22px;margin-bottom:13px}
+.review-item .r-head{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin-bottom:9px}
+.r-badge{border-radius:99px;padding:3px 12px;font-size:13px;font-weight:800}
+.r-badge.ok{background:#e2f4ea;color:#176b44}
+.r-badge.bad{background:#fde7e6;color:#a12b27}
+.r-badge.skip{background:#fdf3e0;color:#8a5a08}
+.r-sec{font-size:13.5px;color:var(--paper-muted);font-weight:600}
+.review-item .r-q{font-weight:700;font-size:17.5px;line-height:1.6;margin:0 0 10px}
+.review-item .r-passage{color:var(--paper-muted);font-size:14.5px;line-height:1.65;background:#f6f8fc;border-radius:10px;padding:10px 14px;margin-bottom:10px;white-space:pre-line}
+.r-ans{line-height:1.75;font-size:16px}
+.r-ans .correct{color:#176b44;font-weight:700}
+.r-ans .wrong{color:#a12b27;font-weight:700}
+.r-exp{margin-top:9px;background:#fdf6dd;border:1px solid #ecdcab;border-radius:10px;padding:11px 15px;line-height:1.7;font-size:15.5px}
+.modal-bg{position:fixed;inset:0;background:rgba(4,10,20,.72);z-index:50;display:none;place-items:center;padding:18px}
+.modal-bg.open{display:grid}
+.modal{background:var(--paper);color:var(--paper-ink);border-radius:20px;padding:28px;max-width:440px;width:100%;box-shadow:0 30px 70px rgba(0,0,0,.5)}
+.modal h3{margin:0 0 8px;font-size:22px}
+.modal p{color:var(--paper-muted);line-height:1.7;margin:0 0 20px}
+.modal-btns{display:flex;gap:10px;flex-wrap:wrap}
+.toast{position:fixed;left:50%;bottom:calc(24px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)));transform:translateX(-50%) translateY(80px);background:#122a4d;border:1px solid var(--line);color:var(--ink);padding:13px 24px;border-radius:99px;font-weight:700;z-index:60;transition:transform .3s;box-shadow:0 16px 40px rgba(0,0,0,.45);max-width:92vw;text-align:center}
+.toast.show{transform:translateX(-50%) translateY(0)}
+.hidden{display:none!important}
+@media(max-width:900px){
+  .hero{grid-template-columns:1fr}
+  .level-grid{grid-template-columns:repeat(2,1fr)}
+  .rules{grid-template-columns:1fr}
+  .exam-grid{grid-template-columns:1fr}
+  .palette{order:2}
+  .scale{grid-template-columns:repeat(2,1fr)}
+  .bd-row{grid-template-columns:120px 1fr 74px}
+}
+@media(max-width:560px){
+  .level-grid{grid-template-columns:1fr}
+  .start-row{grid-template-columns:1fr}
+  .btn-gold{width:100%}
+  .q-card{padding:20px 16px}
+  .start-panel{padding:20px 16px}
+  .stat{min-width:calc(50% - 6px);flex:1}
+  .marks-table th,.marks-table td{padding:11px 10px;font-size:14.5px}
+}
+@media print{
+  body{background:#fff;color:#000}
+  .exam-top,.result-actions,.review-filters,.palette,.q-nav{display:none!important}
+  .review-item,.breakdown{border:1px solid #ccc}
+}
+</style>
+</head>
+<body>
+<div class="flagbar"></div>
+
+<!-- ============ HOME ============ -->
+<div id="homeView">
+  <div class="wrap">
+    <div class="topbar">
+      <div class="brand">
+        <div class="brand-mark">B2G</div>
+        <div>
+          <div class="brand-name">Bengal<span>2</span>Germany</div>
+          <div class="brand-sub">বাংলা থেকে জার্মানি — আমার যাত্রা</div>
+        </div>
+      </div>
+      <div class="free-pill">সম্পূর্ণ FREE 🙏</div>
+    </div>
+
+    <section class="hero">
+      <div>
+        <div class="namaskar">নমস্কার 🙏 শুভেচ্ছা রইল</div>
+        <h1>জার্মান পরীক্ষায় আপনি<br>কতটা <span class="gold">তৈরি?</span></h1>
+        <p class="lead">আপনার লেভেল বেছে নিন — <b>A1, A2, B1</b> বা <b>B2</b> — আর <b>১০০ নম্বরের</b> পূর্ণ অনুশীলন পরীক্ষা দিন। প্রতিটি লেভেলে <b>৫০০+ প্রশ্নের (১০০০ নম্বরের) প্রশ্নব্যাংক</b> থেকে প্রতিবার নতুন সেটের প্রশ্ন আসবে — মুখস্থ করে লাভ নেই, সত্যিকারের প্রস্তুতিই যাচাই হবে।</p>
+        <div class="hero-stats">
+          <div class="stat"><b>৪টি</b><span>লেভেল A1–B2</span></div>
+          <div class="stat"><b>১০০</b><span>মোট নম্বর</span></div>
+          <div class="stat"><b>৫০টি</b><span>প্রশ্ন × ২ নম্বর</span></div>
+          <div class="stat"><b>৫০০+</b><span>প্রশ্নব্যাংক / লেভেল</span></div>
+        </div>
+      </div>
+      <div class="benchmark">
+        <h3>কেন ৬০% মানেই পরীক্ষার জন্য তৈরি?</h3>
+        <p>এই টেস্ট আসল পরীক্ষার চেয়ে <b>কঠিন করে</b> সাজানো — কঠিন শব্দ, ফাঁদ-ওয়ালা অপশন, সময়ের চাপ। তাই এখানে পাশের মানদণ্ডও কঠোর।</p>
+        <div class="bench-row">
+          <div class="bench-num">৬০%</div>
+          <div class="bench-arrow">➜</div>
+          <div>
+            <div style="font-family:'Baloo Da 2';font-weight:800;font-size:24px;color:var(--gold2)">৮০–৯০%</div>
+            <div style="color:var(--muted);font-size:14px">আসল পরীক্ষায় পাওয়ার মতো প্রস্তুতি</div>
+          </div>
+        </div>
+        <div class="bench-bar"><div class="bench-fill" style="width:60%"></div></div>
+        <div class="bench-labels"><span>০</span><span>এই টেস্টে ৬০ = তৈরি ✅</span><span>১০০</span></div>
+        <p style="font-size:14px">এখানে ৬০ বা তার বেশি পেলে বুঝবেন — আপনি আসল Goethe পরীক্ষার জন্য প্রস্তুত। আত্মবিশ্বাস নিয়ে ফর্ম পূরণ করুন।</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <h2>১. আপনার লেভেল বেছে নিন</h2>
+      <p class="sub">যে লেভেলের পরীক্ষা দিতে চান, সেটিতে চাপ দিন। তারপর নাম লিখে পরীক্ষা শুরু করুন।</p>
+      <div class="level-grid" id="levelGrid"></div>
+
+      <div class="start-panel">
+        <h3 id="startTitle">A1 — পরীক্ষা শুরু করুন</h3>
+        <p class="detail" id="startDetail"></p>
+        <div class="topics" id="topicChips"></div>
+        <div class="start-row">
+          <div class="field">
+            <label for="nameInput">আপনার নাম (ফলাফলে দেখাবে)</label>
+            <input id="nameInput" type="text" placeholder="যেমন: সৌরভ মণ্ডল" autocomplete="name" maxlength="60">
+          </div>
+          <button class="btn-gold" id="startBtn">পরীক্ষা শুরু করুন ▶</button>
+        </div>
+        <p style="color:var(--paper-muted);font-size:14px;margin:14px 0 0;line-height:1.7">⏱️ সময় শেষ হলে পরীক্ষা নিজে থেকে জমা হয়ে যাবে। মাঝপথে উত্তর বদলাতে পারবেন, কঠিন প্রশ্নে ⚑ চিহ্ন দিয়ে পরে ফিরে আসতে পারবেন।</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <h2>২. পরীক্ষা কীভাবে হবে?</h2>
+      <p class="sub">Goethe পরীক্ষার ধাঁচে সাজানো — শব্দ, ব্যাকরণ, পড়া বোঝা আর দৈনন্দিন কথোপকথন।</p>
+      <div class="rules">
+        <div class="rule"><div class="ico">🎲</div><h3>প্রতিবার নতুন প্রশ্ন</h3><p>৫০০+ প্রশ্নের ব্যাংক থেকে এলোমেলোভাবে ৫০টি প্রশ্ন বেছে নেওয়া হয়, অপশনের ক্রমও প্রতিবার বদলে যায়। একই সেট আবার পাওয়ার সম্ভাবনা প্রায় নেই — তাই মুখস্থ নয়, শেখাটাই কাজে লাগবে।</p></div>
+        <div class="rule"><div class="ico">⏱️</div><h3>সময়ের চাপসহ</h3><p>আসল পরীক্ষার মতোই নির্দিষ্ট সময়। A1 ও A2-তে ৬০ মিনিট, B1-এ ৭৫ মিনিট, B2-তে ৯০ মিনিট। সময় শেষ হলে উত্তর নিজে থেকে জমা পড়বে।</p></div>
+        <div class="rule"><div class="ico">📊</div><h3>বাংলায় ব্যাখ্যাসহ ফলাফল</h3><p>জমা দিলেই নম্বর, কোন অংশে দুর্বল, আর প্রতিটি প্রশ্নের সঠিক উত্তর বাংলায় ব্যাখ্যাসহ দেখতে পাবেন — ভুল থেকে শেখার জন্য।</p></div>
+      </div>
+      <div style="height:18px"></div>
+      <table class="marks-table">
+        <tr><th>অংশ</th><th>কী থাকবে</th><th>প্রশ্ন</th><th>নম্বর</th></tr>
+        <tr><td><b>Wortschatz</b> (শব্দভান্ডার)</td><td>অর্থ, der/die/das, বহুবচন, বিপরীত শব্দ</td><td>১৪টি</td><td>২৮</td></tr>
+        <tr><td><b>Grammatik</b> (ব্যাকরণ)</td><td>ক্রিয়ার রূপ, বিভক্তি, বাক্য গঠন</td><td>১৮টি</td><td>৩৬</td></tr>
+        <tr><td><b>Lesen</b> (পড়া বোঝা)</td><td>ছোট লেখা পড়ে প্রশ্নের উত্তর</td><td>১২টি</td><td>২৪</td></tr>
+        <tr><td><b>Alltag &amp; Dialog</b> (দৈনন্দিন কথা)</td><td>পরিস্থিতি অনুযায়ী সঠিক জবাব</td><td>৬টি</td><td>১২</td></tr>
+        <tr><td colspan="2">মোট</td><td>৫০টি</td><td>১০০</td></tr>
+      </table>
+    </section>
+
+    <div class="caution">⚠️ <b>সাবধান:</b> এই পরীক্ষা ও Bengal2Germany-এর সব PDF সম্পূর্ণ <b>FREE</b>। কেউ টাকা চাইলে এক টাকাও দেবেন না — তিনি প্রতারণা করছেন। জ্ঞান সবার জন্য, টাকার জন্য নয়। 🙏</div>
+
+    <footer>
+      <div class="creator">তৈরি করেছেন — <span>Sourav Mandal</span> (সৌরভ মণ্ডল)</div>
+      <div>Bengal2Germany • বাংলা থেকে জার্মানি — আমার যাত্রা 🇩🇪</div>
+      <div style="font-size:14px;max-width:640px;margin:8px auto 0">এটি অনুশীলনের জন্য তৈরি টেস্ট, Goethe-Institut-এর অফিসিয়াল পরীক্ষা নয়। ৬০% মানদণ্ডটি প্রস্তুতি যাচাইয়ের নির্দেশনা — আসল ফল আপনার পরীক্ষার দিনের পারফরম্যান্সের ওপর নির্ভর করবে। সবার মঙ্গল হোক। 🙏</div>
+    </footer>
+  </div>
+</div>
+
+<!-- ============ EXAM ============ -->
+<div id="examView" class="hidden">
+  <div class="exam-top">
+    <div class="wrap exam-top-in">
+      <div class="exam-level"><span id="examLevelLabel">A1</span> পরীক্ষা</div>
+      <div class="answered-count" id="answeredCount">০ / ৫০ উত্তর দিয়েছেন</div>
+      <div class="timer" id="timer">৬০:০০</div>
+      <button class="btn-submit" id="submitBtn">জমা দিন ✓</button>
+    </div>
+  </div>
+  <div class="wrap">
+    <div class="progress"><div class="progress-fill" id="progressFill" style="width:0%"></div></div>
+    <div class="exam-grid">
+      <div class="q-card" id="qCard"></div>
+      <aside class="palette">
+        <h3>প্রশ্নের তালিকা</h3>
+        <div class="palette-grid" id="paletteGrid"></div>
+        <div class="palette-legend">
+          <div><span class="dot" style="background:rgba(46,158,107,.85)"></span>উত্তর দিয়েছেন</div>
+          <div><span class="dot" style="background:transparent;border:1.5px solid rgba(255,255,255,.4)"></span>বাকি আছে</div>
+          <div>⚑ চিহ্ন = পরে আবার দেখবেন</div>
+        </div>
+        <button class="btn-ghost" id="quitBtn" style="width:100%;margin-top:14px">পরীক্ষা ছেড়ে দিন</button>
+      </aside>
+    </div>
+  </div>
+</div>
+
+<!-- ============ RESULT ============ -->
+<div id="resultView" class="hidden">
+  <div class="wrap">
+    <div class="result-hero">
+      <div class="namaskar" id="resultNamaskar">নমস্কার 🙏</div>
+      <div class="score-ring">
+        <svg width="196" height="196" viewBox="0 0 196 196">
+          <circle cx="98" cy="98" r="86" fill="none" stroke="rgba(255,255,255,.12)" stroke-width="15"/>
+          <circle id="scoreArc" cx="98" cy="98" r="86" fill="none" stroke="url(#goldGrad)" stroke-width="15" stroke-linecap="round" stroke-dasharray="540.4" stroke-dashoffset="540.4"/>
+          <defs><linearGradient id="goldGrad" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#a87f14"/><stop offset="1" stop-color="#f5c542"/></linearGradient></defs>
+        </svg>
+        <div class="score-center"><b id="scoreNum">০</b><span>১০০ নম্বরের মধ্যে</span></div>
+      </div>
+      <h2 class="verdict display" id="verdictTitle"></h2>
+      <p class="verdict-sub" id="verdictSub"></p>
+      <div class="result-meta" id="resultMeta"></div>
+      <div class="result-actions">
+        <button class="btn-gold" id="retakeBtn">🎲 নতুন প্রশ্নে আবার পরীক্ষা</button>
+        <button class="btn-ghost" id="changeLevelBtn">অন্য লেভেল বেছে নিন</button>
+        <button class="btn-ghost" id="copyBtn">📋 ফলাফল কপি করুন</button>
+      </div>
+    </div>
+
+    <div class="breakdown">
+      <h3>অংশ অনুযায়ী নম্বর</h3>
+      <div id="breakdownRows"></div>
+      <div class="scale" id="scaleRow"></div>
+    </div>
+
+    <div class="review-filters" id="reviewFilters">
+      <button class="filter-btn on" data-filter="all">সব প্রশ্ন</button>
+      <button class="filter-btn" data-filter="wrong">✗ ভুলগুলো</button>
+      <button class="filter-btn" data-filter="correct">✓ সঠিকগুলো</button>
+      <button class="filter-btn" data-filter="skipped">— বাদ দেওয়া</button>
+    </div>
+    <div id="reviewList"></div>
+
+    <div class="caution">⚠️ <b>মনে রাখবেন:</b> এই পরীক্ষা সম্পূর্ণ <b>FREE</b>। কেউ টাকা চাইলে দেবেন না। আরেকবার নতুন প্রশ্নে পরীক্ষা দিয়ে নিজেকে আরও যাচাই করুন। 🙏</div>
+    <footer>
+      <div class="creator">তৈরি করেছেন — <span>Sourav Mandal</span> (সৌরভ মণ্ডল)</div>
+      <div>Bengal2Germany • সবার মঙ্গল হোক 🙏</div>
+    </footer>
+  </div>
+</div>
+
+<div class="modal-bg" id="modalBg">
+  <div class="modal" role="dialog" aria-modal="true">
+    <h3 id="modalTitle"></h3>
+    <p id="modalText"></p>
+    <div class="modal-btns">
+      <button class="btn-gold" id="modalYes" style="font-size:17px;padding:13px 24px"></button>
+      <button class="btn-light" id="modalNo"></button>
+    </div>
+  </div>
+</div>
+<div class="toast" id="toast"></div>
+
+<script>
+"use strict";
+/* ================= Helpers ================= */
+var BN_DIGITS=["০","১","২","৩","৪","৫","৬","৭","৮","৯"];
+function bn(n){return String(n).replace(/[0-9]/g,function(d){return BN_DIGITS[+d];});}
+function shuffle(a){a=a.slice();for(var i=a.length-1;i>0;i--){var j=Math.floor(Math.random()*(i+1));var t=a[i];a[i]=a[j];a[j]=t;}return a;}
+function sample(a,n){return shuffle(a).slice(0,n);}
+function esc(s){return String(s).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;");}
+function pickDistractors(pool,correct,n){
+  var seen={},out=[];
+  seen[correct]=true;
+  var sh=shuffle(pool);
+  for(var i=0;i<sh.length&&out.length<n;i++){if(!seen[sh[i]]){seen[sh[i]]=true;out.push(sh[i]);}}
+  return out;
+}
+function makeQ(section,instruction,stem,correct,distractors,explanation,passage){
+  var opts=shuffle([correct].concat(distractors.slice(0,3)));
+  return {section:section,instruction:instruction,stem:stem,options:opts,
+    answer:opts.indexOf(correct),explanation:explanation||"",
+    passageTitle:passage?passage[0]:"",passageText:passage?passage[1]:""};
+}
+</script>
+<script>
+/* ================= Question bank data =================
+   Vocab: [German, Bengali meaning, article, plural]
+   Grammar/Dialog: [stem, correct, wrong1, wrong2, wrong3, Bengali explanation]
+   Reading: [title, text, [[stem, correct, w1, w2, w3, explanation], ...]] */
+var DATA = {};
+
+/* ---------- A1 ---------- */
+DATA.A1 = {
+  name:"প্রাথমিক", timeMin:60,
+  desc:"নিজের পরিচয়, পরিবার, খাবার, কেনাকাটা, সময় আর দৈনন্দিন সহজ কথা। Goethe A1 পরীক্ষার ধাঁচে সাজানো।",
+  topics:["পরিচয় ও পরিবার","খাবার ও বাজার","সময় ও দিন","sein / haben","der-die-das","বর্তমান কাল"],
+  vocab:[
+    ["Mutter","মা","die","Mütter"],["Vater","বাবা","der","Väter"],["Kind","শিশু","das","Kinder"],
+    ["Frau","মহিলা / স্ত্রী","die","Frauen"],["Mann","পুরুষ / স্বামী","der","Männer"],
+    ["Freund","বন্ধু (ছেলে)","der","Freunde"],["Freundin","বান্ধবী","die","Freundinnen"],
+    ["Lehrer","শিক্ষক","der","Lehrer"],["Schule","বিদ্যালয়","die","Schulen"],["Buch","বই","das","Bücher"],
+    ["Haus","বাড়ি","das","Häuser"],["Wohnung","বাসা / ফ্ল্যাট","die","Wohnungen"],["Zimmer","ঘর","das","Zimmer"],
+    ["Küche","রান্নাঘর","die","Küchen"],["Tisch","টেবিল","der","Tische"],["Stuhl","চেয়ার","der","Stühle"],
+    ["Bett","বিছানা","das","Betten"],["Tür","দরজা","die","Türen"],["Fenster","জানালা","das","Fenster"],
+    ["Stadt","শহর","die","Städte"],["Straße","রাস্তা","die","Straßen"],["Bahnhof","রেলস্টেশন","der","Bahnhöfe"],
+    ["Zug","ট্রেন","der","Züge"],["Bus","বাস","der","Busse"],["Auto","গাড়ি","das","Autos"],
+    ["Fahrrad","সাইকেল","das","Fahrräder"],["Wasser","জল","das",""],["Brot","পাউরুটি","das","Brote"],
+    ["Milch","দুধ","die",""],["Kaffee","কফি","der",""],["Tee","চা","der",""],
+    ["Apfel","আপেল","der","Äpfel"],["Banane","কলা","die","Bananen"],["Reis","ভাত / চাল","der",""],
+    ["Fisch","মাছ","der","Fische"],["Fleisch","মাংস","das",""],["Ei","ডিম","das","Eier"],
+    ["Käse","পনির / চিজ","der",""],["Markt","বাজার","der","Märkte"],["Geschäft","দোকান","das","Geschäfte"],
+    ["Geld","টাকা","das",""],["Preis","দাম","der","Preise"],["Tag","দিন","der","Tage"],
+    ["Woche","সপ্তাহ","die","Wochen"],["Monat","মাস","der","Monate"],["Jahr","বছর","das","Jahre"],
+    ["Morgen","সকাল","der","Morgen"],["Abend","সন্ধ্যা","der","Abende"],["Nacht","রাত","die","Nächte"],
+    ["Uhr","ঘড়ি","die","Uhren"],["Zeit","সময়","die","Zeiten"],["Arbeit","কাজ","die","Arbeiten"],
+    ["Beruf","পেশা","der","Berufe"],["Arzt","ডাক্তার","der","Ärzte"],["Krankenhaus","হাসপাতাল","das","Krankenhäuser"],
+    ["Apotheke","ওষুধের দোকান","die","Apotheken"],["Handy","মোবাইল ফোন","das","Handys"],
+    ["Computer","কম্পিউটার","der","Computer"],["Schlüssel","চাবি","der","Schlüssel"],["Tasche","ব্যাগ","die","Taschen"],
+    ["Kleid","জামা / পোশাক","das","Kleider"],["Wetter","আবহাওয়া","das",""],["Sonne","সূর্য","die",""],
+    ["Regen","বৃষ্টি","der",""],["Hund","কুকুর","der","Hunde"],["Katze","বিড়াল","die","Katzen"],
+    ["Vogel","পাখি","der","Vögel"],["Blume","ফুল","die","Blumen"],["Baum","গাছ","der","Bäume"],
+    ["Garten","বাগান","der","Gärten"],["Land","দেশ","das","Länder"],["Sprache","ভাষা","die","Sprachen"],
+    ["Frage","প্রশ্ন","die","Fragen"],["Antwort","উত্তর","die","Antworten"],["Name","নাম","der","Namen"],
+    ["Adresse","ঠিকানা","die","Adressen"],["Telefon","টেলিফোন","das","Telefone"]
+  ],
+  opposites:[
+    ["groß","klein","বড় ↔ ছোট"],["alt","jung","বয়স্ক ↔ তরুণ"],["gut","schlecht","ভালো ↔ খারাপ"],
+    ["heiß","kalt","গরম ↔ ঠান্ডা"],["schnell","langsam","দ্রুত ↔ ধীরে"],["teuer","billig","দামি ↔ সস্তা"],
+    ["neu","alt","নতুন ↔ পুরনো"],["offen","geschlossen","খোলা ↔ বন্ধ"],["richtig","falsch","ঠিক ↔ ভুল"],
+    ["leicht","schwer","সহজ / হালকা ↔ কঠিন / ভারী"],["früh","spät","তাড়াতাড়ি ↔ দেরিতে"],
+    ["hier","dort","এখানে ↔ ওখানে"],["viel","wenig","অনেক ↔ অল্প"],["immer","nie","সবসময় ↔ কখনোই না"],
+    ["glücklich","traurig","খুশি ↔ দুঃখিত"],["gesund","krank","সুস্থ ↔ অসুস্থ"]
+  ],
+  verbs:[ /* [infinitive, ich, du, er/sie/es, wir, ihr, Bengali] */
+    ["gehen","gehe","gehst","geht","gehen","geht","যাওয়া"],["kommen","komme","kommst","kommt","kommen","kommt","আসা"],
+    ["wohnen","wohne","wohnst","wohnt","wohnen","wohnt","বাস করা"],["lernen","lerne","lernst","lernt","lernen","lernt","শেখা"],
+    ["arbeiten","arbeite","arbeitest","arbeitet","arbeiten","arbeitet","কাজ করা"],
+    ["sprechen","spreche","sprichst","spricht","sprechen","sprecht","কথা বলা"],
+    ["essen","esse","isst","isst","essen","esst","খাওয়া"],["trinken","trinke","trinkst","trinkt","trinken","trinkt","পান করা"],
+    ["lesen","lese","liest","liest","lesen","lest","পড়া"],["schreiben","schreibe","schreibst","schreibt","schreiben","schreibt","লেখা"],
+    ["hören","höre","hörst","hört","hören","hört","শোনা"],["sehen","sehe","siehst","sieht","sehen","seht","দেখা"],
+    ["kaufen","kaufe","kaufst","kauft","kaufen","kauft","কেনা"],["machen","mache","machst","macht","machen","macht","করা"],
+    ["spielen","spiele","spielst","spielt","spielen","spielt","খেলা"],["schlafen","schlafe","schläfst","schläft","schlafen","schlaft","ঘুমানো"],
+    ["fahren","fahre","fährst","fährt","fahren","fahrt","যানবাহনে যাওয়া"],["helfen","helfe","hilfst","hilft","helfen","helft","সাহায্য করা"],
+    ["geben","gebe","gibst","gibt","geben","gebt","দেওয়া"],["nehmen","nehme","nimmst","nimmt","nehmen","nehmt","নেওয়া"],
+    ["sein","bin","bist","ist","sind","seid","হওয়া / থাকা"],["haben","habe","hast","hat","haben","habt","থাকা (অধিকারে)"],
+    ["können","kann","kannst","kann","können","könnt","পারা"],["müssen","muss","musst","muss","müssen","müsst","অবশ্যই করতে হওয়া"],
+    ["wollen","will","willst","will","wollen","wollt","চাওয়া"],["mögen","mag","magst","mag","mögen","mögt","পছন্দ করা"]
+  ]
+};
+
+/* ---------- A2 ---------- */
+DATA.A2 = {
+  name:"প্রাথমিক-উন্নত", timeMin:60,
+  desc:"ভ্রমণ, কাজ, স্বাস্থ্য, কেনাকাটা আর অতীতের ঘটনা বলা। Perfekt কাল আর দৈনন্দিন পরিস্থিতিতে জোর দেওয়া হয়েছে।",
+  topics:["ভ্রমণ ও হোটেল","কাজ ও আবেদন","স্বাস্থ্য","Perfekt কাল","Modal ক্রিয়া","weil / dass"],
+  vocab:[
+    ["Reise","ভ্রমণ","die","Reisen"],["Urlaub","ছুটি (ভ্রমণের)","der","Urlaube"],["Flughafen","বিমানবন্দর","der","Flughäfen"],
+    ["Flug","ফ্লাইট / উড়ান","der","Flüge"],["Ticket","টিকিট","das","Tickets"],["Koffer","স্যুটকেস","der","Koffer"],
+    ["Pass","পাসপোর্ট","der","Pässe"],["Grenze","সীমান্ত","die","Grenzen"],["Insel","দ্বীপ","die","Inseln"],
+    ["Strand","সমুদ্রসৈকত","der","Strände"],["Berg","পাহাড়","der","Berge"],["Fluss","নদী","der","Flüsse"],
+    ["Wald","বন","der","Wälder"],["Erfahrung","অভিজ্ঞতা","die","Erfahrungen"],["Ausbildung","কারিগরি প্রশিক্ষণ","die","Ausbildungen"],
+    ["Bewerbung","চাকরির আবেদন","die","Bewerbungen"],["Lebenslauf","জীবনবৃত্তান্ত","der","Lebensläufe"],
+    ["Termin","সাক্ষাতের নির্দিষ্ট সময়","der","Termine"],["Besprechung","সভা / মিটিং","die","Besprechungen"],
+    ["Kollege","সহকর্মী","der","Kollegen"],["Chef","বস / প্রধান","der","Chefs"],["Gehalt","বেতন","das","Gehälter"],
+    ["Konto","ব্যাংক অ্যাকাউন্ট","das","Konten"],["Rechnung","বিল","die","Rechnungen"],["Vertrag","চুক্তি","der","Verträge"],
+    ["Versicherung","বীমা","die","Versicherungen"],["Gesundheit","স্বাস্থ্য","die",""],["Schmerz","ব্যথা","der","Schmerzen"],
+    ["Fieber","জ্বর","das",""],["Rezept","প্রেসক্রিপশন / রেসিপি","das","Rezepte"],["Medikament","ওষুধ","das","Medikamente"],
+    ["Unfall","দুর্ঘটনা","der","Unfälle"],["Polizei","পুলিশ","die",""],["Feuerwehr","দমকল বাহিনী","die","Feuerwehren"],
+    ["Hilfe","সাহায্য","die",""],["Nachricht","খবর / বার্তা","die","Nachrichten"],["Zeitung","সংবাদপত্র","die","Zeitungen"],
+    ["Zeitschrift","পত্রিকা / ম্যাগাজিন","die","Zeitschriften"],["Internet","ইন্টারনেট","das",""],
+    ["E-Mail","ইমেইল","die","E-Mails"],["Anruf","ফোনকল","der","Anrufe"],["Einladung","নিমন্ত্রণ","die","Einladungen"],
+    ["Geburtstag","জন্মদিন","der","Geburtstage"],["Hochzeit","বিবাহ","die","Hochzeiten"],["Geschenk","উপহার","das","Geschenke"],
+    ["Feier","অনুষ্ঠান / উৎসব","die","Feiern"],["Nachbar","প্রতিবেশী","der","Nachbarn"],["Dorf","গ্রাম","das","Dörfer"],
+    ["Brücke","সেতু","die","Brücken"],["Kirche","গির্জা","die","Kirchen"],["Museum","জাদুঘর","das","Museen"],
+    ["Kino","সিনেমা হল","das","Kinos"],["Theater","থিয়েটার","das","Theater"],["Sport","খেলাধুলা","der",""],
+    ["Fußball","ফুটবল","der","Fußbälle"],["Mannschaft","দল / টিম","die","Mannschaften"],["Spiel","খেলা","das","Spiele"],
+    ["Gewinner","বিজয়ী","der","Gewinner"],["Hose","প্যান্ট","die","Hosen"],["Hemd","শার্ট","das","Hemden"],
+    ["Schuh","জুতা","der","Schuhe"],["Jacke","জ্যাকেট","die","Jacken"],["Größe","মাপ / আকার","die","Größen"],
+    ["Farbe","রং","die","Farben"],["Qualität","মান","die","Qualitäten"],["Angebot","অফার / প্রস্তাব","das","Angebote"],
+    ["Rabatt","ছাড় / ডিসকাউন্ট","der","Rabatte"],["Kunde","ক্রেতা","der","Kunden"],["Verkäufer","বিক্রেতা","der","Verkäufer"],
+    ["Frühstück","সকালের খাবার","das",""],["Mittagessen","দুপুরের খাবার","das",""],["Abendessen","রাতের খাবার","das",""],
+    ["Restaurant","রেস্তোরাঁ","das","Restaurants"],["Speisekarte","খাবারের মেনু","die","Speisekarten"],
+    ["Getränk","পানীয়","das","Getränke"]
+  ],
+  opposites:[
+    ["gesund","krank","সুস্থ ↔ অসুস্থ"],["stark","schwach","শক্তিশালী ↔ দুর্বল"],["reich","arm","ধনী ↔ গরিব"],
+    ["bekannt","unbekannt","পরিচিত ↔ অপরিচিত"],["wichtig","unwichtig","গুরুত্বপূর্ণ ↔ গুরুত্বহীন"],
+    ["möglich","unmöglich","সম্ভব ↔ অসম্ভব"],["zufrieden","unzufrieden","সন্তুষ্ট ↔ অসন্তুষ্ট"],
+    ["freundlich","unfreundlich","বন্ধুসুলভ ↔ অভদ্র"],["sauber","schmutzig","পরিষ্কার ↔ নোংরা"],
+    ["trocken","nass","শুকনো ↔ ভেজা"],["voll","leer","ভরা ↔ খালি"],["dick","dünn","মোটা ↔ পাতলা"],
+    ["breit","schmal","চওড়া ↔ সরু"],["nah","fern","কাছে ↔ দূরে"],["zusammen","allein","একসাথে ↔ একা"],
+    ["anfangen","aufhören","শুরু করা ↔ থামা"]
+  ],
+  verbs:[ /* [infinitive, Partizip II, auxiliary, Bengali] */
+    ["machen","gemacht","haben","করা"],["lernen","gelernt","haben","শেখা"],["arbeiten","gearbeitet","haben","কাজ করা"],
+    ["kaufen","gekauft","haben","কেনা"],["spielen","gespielt","haben","খেলা"],["hören","gehört","haben","শোনা"],
+    ["schreiben","geschrieben","haben","লেখা"],["lesen","gelesen","haben","পড়া"],["sprechen","gesprochen","haben","কথা বলা"],
+    ["essen","gegessen","haben","খাওয়া"],["trinken","getrunken","haben","পান করা"],["sehen","gesehen","haben","দেখা"],
+    ["geben","gegeben","haben","দেওয়া"],["nehmen","genommen","haben","নেওয়া"],["helfen","geholfen","haben","সাহায্য করা"],
+    ["fahren","gefahren","sein","যানবাহনে যাওয়া"],["gehen","gegangen","sein","যাওয়া"],["kommen","gekommen","sein","আসা"],
+    ["bleiben","geblieben","sein","থেকে যাওয়া"],["aufstehen","aufgestanden","sein","ঘুম থেকে ওঠা"],
+    ["einschlafen","eingeschlafen","sein","ঘুমিয়ে পড়া"],["besuchen","besucht","haben","দেখা করতে যাওয়া"],
+    ["verstehen","verstanden","haben","বোঝা"],["vergessen","vergessen","haben","ভুলে যাওয়া"],
+    ["beginnen","begonnen","haben","শুরু করা"],["gewinnen","gewonnen","haben","জেতা"],
+    ["verlieren","verloren","haben","হারা / হারানো"],["bringen","gebracht","haben","আনা"],
+    ["denken","gedacht","haben","ভাবা"],["wissen","gewusst","haben","জানা"],
+    ["fliegen","geflogen","sein","উড়ে যাওয়া"],["umziehen","umgezogen","sein","বাসা বদল করা"]
+  ]
+};
+</script>
+<script>
+/* ---------- B1 ---------- */
+DATA.B1 = {
+  name:"মধ্যম", timeMin:75,
+  desc:"সমাজ, পরিবেশ, কাজ ও স্বাস্থ্য নিয়ে মতামত দেওয়া, কারণ-ফল বোঝানো। Goethe B1 পরীক্ষার ধাঁচে সাজানো।",
+  topics:["সমাজ ও পরিবেশ","কাজ ও Ausbildung","স্বাস্থ্য ও Pflege","Konjunktiv II","Passiv","Nebensatz"],
+  vocab:[
+    ["Umwelt","পরিবেশ","die",""],["Klima","জলবায়ু","das",""],["Natur","প্রকৃতি","die",""],
+    ["Energie","শক্তি","die","Energien"],["Müll","আবর্জনা","der",""],["Verkehr","যানবাহন / ট্রাফিক","der",""],
+    ["Stau","যানজট","der","Staus"],["Bevölkerung","জনসংখ্যা","die",""],["Gesellschaft","সমাজ","die","Gesellschaften"],
+    ["Regierung","সরকার","die","Regierungen"],["Wahl","নির্বাচন","die","Wahlen"],["Gesetz","আইন","das","Gesetze"],
+    ["Recht","অধিকার","das","Rechte"],["Meinung","মতামত","die","Meinungen"],["Diskussion","আলোচনা","die","Diskussionen"],
+    ["Entscheidung","সিদ্ধান্ত","die","Entscheidungen"],["Möglichkeit","সম্ভাবনা / সুযোগ","die","Möglichkeiten"],
+    ["Vorteil","সুবিধা","der","Vorteile"],["Nachteil","অসুবিধা","der","Nachteile"],["Grund","কারণ","der","Gründe"],
+    ["Folge","ফলাফল / পরিণতি","die","Folgen"],["Ziel","লক্ষ্য","das","Ziele"],["Erfolg","সাফল্য","der","Erfolge"],
+    ["Fehler","ভুল","der","Fehler"],["Lösung","সমাধান","die","Lösungen"],["Problem","সমস্যা","das","Probleme"],
+    ["Aufgabe","কাজ / দায়িত্ব","die","Aufgaben"],["Prüfung","পরীক্ষা","die","Prüfungen"],["Ergebnis","ফলাফল","das","Ergebnisse"],
+    ["Zeugnis","সার্টিফিকেট / মার্কশিট","das","Zeugnisse"],["Universität","বিশ্ববিদ্যালয়","die","Universitäten"],
+    ["Studium","উচ্চশিক্ষায় পড়াশোনা","das",""],["Praktikum","ইন্টার্নশিপ","das","Praktika"],
+    ["Berufserfahrung","পেশাগত অভিজ্ঞতা","die",""],["Arbeitsplatz","কর্মস্থল","der","Arbeitsplätze"],
+    ["Arbeitgeber","নিয়োগকর্তা","der","Arbeitgeber"],["Arbeitnehmer","কর্মচারী","der","Arbeitnehmer"],
+    ["Kündigung","চাকরি ছাড়ার নোটিশ","die","Kündigungen"],["Lohn","মজুরি","der","Löhne"],
+    ["Steuer","কর / ট্যাক্স","die","Steuern"],["Miete","বাড়িভাড়া","die","Mieten"],["Vermieter","বাড়িওয়ালা","der","Vermieter"],
+    ["Haushalt","গৃহস্থালি","der","Haushalte"],["Beziehung","সম্পর্ক","die","Beziehungen"],["Vertrauen","বিশ্বাস","das",""],
+    ["Freundschaft","বন্ধুত্ব","die","Freundschaften"],["Kindheit","শৈশব","die",""],["Zukunft","ভবিষ্যৎ","die",""],
+    ["Vergangenheit","অতীত","die",""],["Erinnerung","স্মৃতি","die","Erinnerungen"],["Gewohnheit","অভ্যাস","die","Gewohnheiten"],
+    ["Ernährung","খাদ্যাভ্যাস / পুষ্টি","die",""],["Bewegung","নড়াচড়া / ব্যায়াম","die","Bewegungen"],
+    ["Krankheit","অসুখ","die","Krankheiten"],["Behandlung","চিকিৎসা","die","Behandlungen"],
+    ["Patient","রোগী","der","Patienten"],["Pflege","সেবা / যত্ন","die",""],["Blutdruck","রক্তচাপ","der",""],
+    ["Notfall","জরুরি অবস্থা","der","Notfälle"],["Rettung","উদ্ধার","die",""],["Sicherheit","নিরাপত্তা","die",""],
+    ["Gefahr","বিপদ","die","Gefahren"],["Schutz","সুরক্ষা","der",""],["Technik","প্রযুক্তি / কৌশল","die",""],
+    ["Gerät","যন্ত্র","das","Geräte"],["Entwicklung","উন্নয়ন / বিকাশ","die","Entwicklungen"],
+    ["Fortschritt","অগ্রগতি","der","Fortschritte"],["Forschung","গবেষণা","die",""],["Wissenschaft","বিজ্ঞান","die","Wissenschaften"],
+    ["Kultur","সংস্কৃতি","die","Kulturen"],["Tradition","ঐতিহ্য","die","Traditionen"],["Religion","ধর্ম","die","Religionen"],
+    ["Fest","উৎসব","das","Feste"],["Alltag","দৈনন্দিন জীবন","der",""],["Freizeit","অবসর সময়","die",""],
+    ["Hobby","শখ","das","Hobbys"],["Veranstaltung","অনুষ্ঠান আয়োজন","die","Veranstaltungen"],
+    ["Eintritt","প্রবেশ / প্রবেশমূল্য","der",""],["Werbung","বিজ্ঞাপন","die",""],["Produkt","পণ্য","das","Produkte"],
+    ["Vergleich","তুলনা","der","Vergleiche"],["Unterschied","পার্থক্য","der","Unterschiede"],
+    ["Heim","আশ্রম / হোম","das","Heime"],["Bewohner","বাসিন্দা","der","Bewohner"],
+    ["Wunde","ক্ষত","die","Wunden"],["Verband","ব্যান্ডেজ","der","Verbände"],
+    ["Spritze","ইনজেকশন","die","Spritzen"],["Rollstuhl","হুইলচেয়ার","der","Rollstühle"]
+  ],
+  opposites:[
+    ["erlaubt","verboten","অনুমোদিত ↔ নিষিদ্ধ"],["öffentlich","privat","সর্বজনীন ↔ ব্যক্তিগত"],
+    ["sicher","gefährlich","নিরাপদ ↔ বিপজ্জনক"],["gesund","ungesund","স্বাস্থ্যকর ↔ অস্বাস্থ্যকর"],
+    ["nützlich","schädlich","উপকারী ↔ ক্ষতিকর"],["selten","häufig","কদাচিৎ ↔ প্রায়ই"],
+    ["steigern","senken","বাড়ানো ↔ কমানো"],["gewinnen","verlieren","জেতা ↔ হারা"],
+    ["zustimmen","ablehnen","সম্মত হওয়া ↔ প্রত্যাখ্যান করা"],["loben","kritisieren","প্রশংসা করা ↔ সমালোচনা করা"],
+    ["sparen","ausgeben","সঞ্চয় করা ↔ খরচ করা"],["steigen","sinken","ওঠা ↔ নামা"],
+    ["stärken","schwächen","শক্তিশালী করা ↔ দুর্বল করা"],["fördern","hindern","এগিয়ে নেওয়া ↔ বাধা দেওয়া"],
+    ["einheimisch","fremd","দেশীয় ↔ বিদেশি / অপরিচিত"],["täglich","selten","প্রতিদিন ↔ কদাচিৎ"]
+  ],
+  verbDrills:[
+    ["Wenn ich mehr Zeit ___, würde ich jeden Tag Sport machen.","hätte","habe","hatte","hätten","Konjunktiv II: haben → hätte (ich/er/sie)। কাল্পনিক শর্তে hätte ব্যবহার হয়।"],
+    ["An deiner Stelle ___ ich zum Arzt gehen.","würde","werde","wurde","wäre","‘তোমার জায়গায় হলে’ — würde + Infinitiv দিয়ে পরামর্শ দেওয়া হয়।"],
+    ["Könnten Sie mir bitte ___?","helfen","hilft","geholfen","helfe","Könnten (ভদ্র অনুরোধ) এর পরে মূল ক্রিয়া (Infinitiv) বসে: helfen।"],
+    ["Das Haus ___ letztes Jahr gebaut.","wurde","wird","werden","war","অতীতের Passiv: wurde + Partizip II (gebaut)।"],
+    ["Die Hausaufgaben ___ jeden Tag kontrolliert.","werden","wird","wurde","ist","বহুবচন (die Hausaufgaben) বলে বর্তমান Passiv-এ werden বসে।"],
+    ["Ich bleibe zu Hause, weil ich krank ___.","bin","ist","sei","war","weil-এর বাক্যে ক্রিয়া সবার শেষে যায়: ..., weil ich krank bin।"],
+    ["Er sagt, dass er morgen ___.","kommt","kommen","gekommen","kam","dass-এর বাক্যে ক্রিয়া শেষে: dass er morgen kommt।"],
+    ["___ es regnet, bleiben wir zu Hause.","Wenn","Als","Ob","Dass","শর্ত বোঝাতে wenn (যদি)। Als শুধু অতীতের একবারের ঘটনায়।"],
+    ["Das ist der Mann, ___ mir geholfen hat.","der","den","dem","dessen","Relativsatz: der Mann কর্তা (Nominativ) বলে der।"],
+    ["Die Frau, ___ ich gestern gesehen habe, ist Ärztin.","die","der","den","das","sehen-এর কর্ম (Akkusativ), die Frau স্ত্রীলিঙ্গ বলে die।"],
+    ["Es ist wichtig, jeden Tag Deutsch ___ lernen.","zu","um","für","ohne","Infinitiv-এর আগে zu বসে: Deutsch zu lernen।"],
+    ["Sie lernt Deutsch, ___ in Deutschland zu arbeiten.","um","ohne","statt","weil","উদ্দেশ্য বোঝাতে um ... zu (কাজ করার জন্য)।"],
+    ["Je mehr du übst, ___ besser wirst du.","desto","so","als","wie","je ... desto = যত ... তত।"],
+    ["Berlin ist größer ___ München.","als","wie","so","desto","তুলনায় Komparativ-এর পরে als বসে।"],
+    ["Er ist so groß ___ sein Bruder.","wie","als","desto","so","সমান তুলনায় so ... wie।"],
+    ["Nachdem er gegessen ___, ging er spazieren.","hatte","hat","ist","wäre","Nachdem-এর পরে Plusquamperfekt: gegessen hatte।"],
+    ["Als ich ein Kind ___, wohnte ich in Kolkata.","war","bin","wäre","sei","অতীতের একবারের সময় বোঝাতে als, আর sein-এর অতীত war।"],
+    ["Ich weiß nicht, ___ er heute kommt.","ob","dass","weil","wenn","হ্যাঁ/না প্রশ্নের পরোক্ষ রূপে ob (কিনা) বসে।"],
+    ["Das Auto ist kaputt. Es muss ___ werden.","repariert","reparieren","repariertet","reparierte","Modal + Passiv: muss repariert werden।"],
+    ["Hättest du Lust, mit mir ins Kino ___ gehen?","zu","um","für","—","Lust haben + zu + Infinitiv: ins Kino zu gehen।"],
+    ["Sie tut so, ___ ob sie alles wüsste.","als","wie","dass","wenn","als ob + Konjunktiv II = যেন সে সব জানে (আসলে জানে না)।"],
+    ["Der Brief ___ gestern geschrieben.","wurde","wird","werden","ist","অতীত Passiv একবচন: wurde geschrieben।"],
+    ["Würden Sie bitte das Fenster ___?","öffnen","öffnet","geöffnet","öffnete","Würden Sie ...? ভদ্র অনুরোধ, পরে Infinitiv: öffnen।"],
+    ["Ich freue mich ___ deinen Besuch.","auf","über","für","an","sich freuen auf = আসন্ন কিছুর জন্য খুশি হওয়া।"]
+  ]
+};
+
+/* ---------- B2 ---------- */
+DATA.B2 = {
+  name:"উন্নত", timeMin:90,
+  desc:"কাজের জায়গা, সমাজ ও বিজ্ঞান নিয়ে যুক্তি দেওয়া, জটিল বাক্য আর আনুষ্ঠানিক ভাষা। Goethe B2 পরীক্ষার ধাঁচে সাজানো।",
+  topics:["কাজ ও সমাজ","পরিবেশ ও বিজ্ঞান","Konjunktiv I","Nominalisierung","ক্রিয়া + Präposition","যুক্তি ও মতামত"],
+  vocab:[
+    ["Verantwortung","দায়িত্ব","die",""],["Voraussetzung","পূর্বশর্ত","die","Voraussetzungen"],
+    ["Bedingung","শর্ত","die","Bedingungen"],["Zusammenhang","সম্পর্ক / প্রসঙ্গ","der","Zusammenhänge"],
+    ["Auswirkung","প্রভাব","die","Auswirkungen"],["Ursache","মূল কারণ","die","Ursachen"],
+    ["Maßnahme","পদক্ষেপ / ব্যবস্থা","die","Maßnahmen"],["Anforderung","চাহিদা / প্রয়োজনীয়তা","die","Anforderungen"],
+    ["Herausforderung","চ্যালেঞ্জ","die","Herausforderungen"],["Gelegenheit","সুযোগ","die","Gelegenheiten"],
+    ["Fähigkeit","দক্ষতা / সামর্থ্য","die","Fähigkeiten"],["Kenntnis","জ্ঞান","die","Kenntnisse"],
+    ["Qualifikation","যোগ্যতা","die","Qualifikationen"],["Weiterbildung","পেশাগত প্রশিক্ষণ","die","Weiterbildungen"],
+    ["Bewerber","আবেদনকারী","der","Bewerber"],["Vorstellungsgespräch","চাকরির সাক্ষাৎকার","das","Vorstellungsgespräche"],
+    ["Schicht","শিফট / স্তর","die","Schichten"],["Belastung","চাপ / বোঝা","die","Belastungen"],
+    ["Erschöpfung","ক্লান্তি / অবসাদ","die",""],["Versorgung","সেবা / সরবরাহ","die",""],
+    ["Betreuung","তত্ত্বাবধান / যত্ন","die",""],["Dokumentation","নথিভুক্তকরণ","die","Dokumentationen"],
+    ["Vorschrift","বিধি / নিয়ম","die","Vorschriften"],["Genehmigung","অনুমতি","die","Genehmigungen"],
+    ["Antrag","আবেদনপত্র","der","Anträge"],["Behörde","কর্তৃপক্ষ / সরকারি দপ্তর","die","Behörden"],
+    ["Aufenthalt","অবস্থান / থাকা","der","Aufenthalte"],["Integration","সমাজে মিশে যাওয়া","die",""],
+    ["Anerkennung","স্বীকৃতি","die",""],["Gleichberechtigung","সমান অধিকার","die",""],
+    ["Diskriminierung","বৈষম্য","die",""],["Armut","দারিদ্র্য","die",""],["Wohlstand","সমৃদ্ধি","der",""],
+    ["Wirtschaft","অর্থনীতি","die",""],["Handel","বাণিজ্য","der",""],["Industrie","শিল্প","die","Industrien"],
+    ["Landwirtschaft","কৃষি","die",""],["Rohstoff","কাঁচামাল","der","Rohstoffe"],["Verbrauch","ভোগ / ব্যবহার","der",""],
+    ["Verschwendung","অপচয়","die",""],["Nachhaltigkeit","টেকসইতা","die",""],["Emission","নির্গমন","die","Emissionen"],
+    ["Klimawandel","জলবায়ু পরিবর্তন","der",""],["Artenvielfalt","জীববৈচিত্র্য","die",""],
+    ["Ressource","সম্পদ","die","Ressourcen"],["Digitalisierung","ডিজিটালাইজেশন","die",""],
+    ["Datenschutz","তথ্য সুরক্ষা","der",""],["Privatsphäre","ব্যক্তিগত গোপনীয়তা","die",""],
+    ["Berichterstattung","সংবাদ পরিবেশন","die",""],["Öffentlichkeit","জনসাধারণ / প্রকাশ্য ক্ষেত্র","die",""],
+    ["Debatte","বিতর্ক","die","Debatten"],["Standpunkt","দৃষ্টিভঙ্গি","der","Standpunkte"],
+    ["Argument","যুক্তি","das","Argumente"],["Beweis","প্রমাণ","der","Beweise"],["Annahme","অনুমান / ধারণা","die","Annahmen"],
+    ["Zweifel","সন্দেহ","der","Zweifel"],["Überzeugung","দৃঢ় বিশ্বাস","die","Überzeugungen"],
+    ["Einstellung","মনোভাব","die","Einstellungen"],["Verhalten","আচরণ","das",""],
+    ["Lebensweise","জীবনযাপনের ধরন","die","Lebensweisen"],["Generation","প্রজন্ম","die","Generationen"],
+    ["Erziehung","লালনপালন / শিক্ষা","die",""],["Bildung","শিক্ষা","die",""],
+    ["Chancengleichheit","সুযোগের সমতা","die",""],["Leistung","কর্মদক্ষতা / সাফল্য","die","Leistungen"],
+    ["Bewertung","মূল্যায়ন","die","Bewertungen"],["Rückmeldung","মতামত / ফিডব্যাক","die","Rückmeldungen"],
+    ["Zusammenarbeit","সহযোগিতা","die",""],["Konflikt","দ্বন্দ্ব / সংঘাত","der","Konflikte"],
+    ["Kompromiss","সমঝোতা","der","Kompromisse"],["Verhandlung","আলোচনা / দরকষাকষি","die","Verhandlungen"],
+    ["Vereinbarung","চুক্তি / সমঝোতা","die","Vereinbarungen"],["Frist","সময়সীমা","die","Fristen"],
+    ["Verzögerung","বিলম্ব","die","Verzögerungen"],["Verbesserung","উন্নতি","die","Verbesserungen"],
+    ["Verschlechterung","অবনতি","die","Verschlechterungen"],["Zunahme","বৃদ্ধি","die","Zunahmen"],
+    ["Abnahme","হ্রাস","die","Abnahmen"],["Anteil","অংশ / ভাগ","der","Anteile"],
+    ["Durchschnitt","গড়","der","Durchschnitte"],["Umfrage","জরিপ","die","Umfragen"],
+    ["Fachkraft","দক্ষ কর্মী","die","Fachkräfte"],["Schichtdienst","শিফট ডিউটি","der","Schichtdienste"],
+    ["Notaufnahme","জরুরি বিভাগ","die","Notaufnahmen"],["Übergabe","দায়িত্ব হস্তান্তর","die","Übergaben"],
+    ["Visite","চিকিৎসকের রাউন্ড","die","Visiten"],["Verordnung","বিধি / নির্দেশ","die","Verordnungen"],
+    ["Einarbeitung","কাজ শেখার প্রশিক্ষণ","die","Einarbeitungen"],["Dienstplan","ডিউটি রোস্টার","der","Dienstpläne"],
+    ["Überstunde","অতিরিক্ত কাজের ঘণ্টা","die","Überstunden"],["Angehörige","স্বজন / আত্মীয়","die","Angehörigen"]
+  ],
+  opposites:[
+    ["vorübergehend","dauerhaft","অস্থায়ী ↔ স্থায়ী"],["freiwillig","gezwungen","স্বেচ্ছায় ↔ বাধ্য হয়ে"],
+    ["ausführlich","knapp","বিস্তারিত ↔ সংক্ষিপ্ত"],["allgemein","speziell","সাধারণ ↔ বিশেষ"],
+    ["bewusst","unbewusst","সচেতনভাবে ↔ অজান্তে"],["unabhängig","abhängig","স্বাধীন ↔ নির্ভরশীল"],
+    ["eindeutig","mehrdeutig","স্পষ্ট ↔ দ্ব্যর্থক"],["wesentlich","unwesentlich","অপরিহার্য ↔ তুচ্ছ"],
+    ["zunehmen","abnehmen","বাড়া ↔ কমা"],["bestätigen","widerlegen","নিশ্চিত করা ↔ খণ্ডন করা"],
+    ["überwiegend","selten","প্রধানত ↔ কদাচিৎ"],["grundsätzlich","ausnahmsweise","মূলত ↔ ব্যতিক্রম হিসেবে"],
+    ["umfangreich","begrenzt","ব্যাপক ↔ সীমিত"],["langfristig","kurzfristig","দীর্ঘমেয়াদি ↔ স্বল্পমেয়াদি"],
+    ["öffentlich","vertraulich","প্রকাশ্য ↔ গোপনীয়"],["einheitlich","unterschiedlich","একরূপ ↔ ভিন্ন ভিন্ন"]
+  ],
+  verbDrills:[
+    ["Der Minister sagte, die Lage ___ sich verbessert.","habe","hat","hätte","habet","পরোক্ষ উক্তিতে (indirekte Rede) Konjunktiv I: habe।"],
+    ["Sie behauptete, sie ___ nichts davon gewusst.","habe","hat","hätte","haben","Konjunktiv I: sie habe ... gewusst।"],
+    ["Er meinte, das ___ keine gute Idee.","sei","ist","wäre","seien","sein-এর Konjunktiv I হলো sei।"],
+    ["Die Patienten müssen sorgfältig ___ werden.","betreut","betreuen","betreute","betreuend","Modal + Passiv: müssen betreut werden।"],
+    ["Das Formular ist bis Freitag ___.","auszufüllen","ausfüllen","ausgefüllt","auszufüllte","sein + zu + Infinitiv = করতে হবে: ist auszufüllen।"],
+    ["___ der schlechten Wetterlage fiel das Fest aus.","Wegen","Trotz","Während","Statt","Wegen + Genitiv = কারণে। Trotz হলে অর্থ উল্টো হতো।"],
+    ["___ aller Bemühungen gelang es ihm nicht.","Trotz","Wegen","Durch","Für","Trotz + Genitiv = সত্ত্বেও।"],
+    ["Die ___ der Kosten führte zu Problemen.","Steigerung","Steigen","Gesteigert","Steigernd","Nominalisierung: steigen → die Steigerung।"],
+    ["Er interessiert sich ___ Politik.","für","an","über","auf","sich interessieren für + Akkusativ।"],
+    ["Sie wartet schon lange ___ den Bus.","auf","für","an","über","warten auf + Akkusativ।"],
+    ["Wir freuen uns ___ das gute Ergebnis.","über","auf","für","an","sich freuen über = ঘটে যাওয়া ভালো কিছুতে খুশি।"],
+    ["Er denkt oft ___ seine Familie.","an","über","für","auf","denken an + Akkusativ।"],
+    ["Das hängt ___ dem Wetter ab.","von","an","mit","für","abhängen von + Dativ।"],
+    ["Je früher wir anfangen, desto ___ sind wir fertig.","schneller","schnell","schnellsten","am schnellsten","je ... desto + Komparativ: desto schneller।"],
+    ["Es wird ___ , dass die Preise steigen.","erwartet","erwarten","erwartete","erwartend","Unpersönliches Passiv: Es wird erwartet, dass ..."],
+    ["Die gestern ___ Entscheidung überraschte alle.","getroffene","treffende","getroffen","treffen","Partizip II বিশেষণ হিসেবে: die getroffene Entscheidung।"],
+    ["Der ___ Zug fährt nach München.","ankommende","angekommene","ankommen","ankommend","Partizip I: der ankommende Zug (যে ট্রেন আসছে)।"],
+    ["___ er reich wäre, würde er ein Haus kaufen.","Wenn","Als","Ob","Dass","কাল্পনিক শর্তে wenn + Konjunktiv II।"],
+    ["Sie spricht Deutsch, ___ wäre sie in Deutschland geboren.","als","wie","dass","wenn","als + Konjunktiv II = যেন সে জার্মানিতে জন্মেছে।"],
+    ["Nicht nur die Kosten, ___ auch die Zeit spielt eine Rolle.","sondern","aber","oder","denn","nicht nur ... sondern auch = শুধু নয়, বরং ...ও।"],
+    ["___ die Arbeit fertig war, gingen alle nach Hause.","Nachdem","Bevor","Seit","Bis","আগে শেষ, পরে যাওয়া — nachdem + Plusquamperfekt ধাঁচ।"],
+    ["Er arbeitet viel, ___ er genug Geld verdient.","damit","um","weil","dass","damit + Nebensatz = যাতে সে যথেষ্ট টাকা আয় করে।"],
+    ["Die Studie zeigt, ___ Bewegung gesund ist.","dass","ob","weil","wenn","zeigen, dass ... = দেখায় যে ...।"],
+    ["Man sollte die Umwelt schützen, ___ wir sie brauchen.","weil","obwohl","damit","sodass","কারণ বোঝাতে weil (কারণ আমরা পরিবেশের ওপর নির্ভরশীল)।"]
+  ]
+};
+</script>
+<script>
+/* ---------- Grammar (static bank) ---------- */
+DATA.A1.grammar=[
+["Ich ___ Sourav. Ich komme aus Indien.","heiße","heißt","heißen","heißt du","ich-এর সঙ্গে heißen → heiße।"],
+["Wir ___ Studenten.","sind","seid","ist","bin","wir-এর সঙ্গে sein → sind।"],
+["___ du einen Bruder?","Hast","Hat","Haben","Habt","du-এর সঙ্গে haben → hast।"],
+["Sie ___ in Berlin. (sie = তিনি, মহিলা)","wohnt","wohne","wohnst","wohnen","er/sie/es-এর সঙ্গে ক্রিয়ায় -t যোগ হয়: wohnt।"],
+["Das ist ___ Buch. (das Buch)","mein","meine","meiner","meinen","das (নিরপেক্ষ) শব্দের আগে mein, meine নয়।"],
+["Ich sehe ___ Mann. (der Mann)","den","der","dem","das","sehen-এর কর্ম Akkusativ: der Mann → den Mann।"],
+["Er trinkt ___ Kaffee. (der Kaffee)","einen","ein","eine","einem","Akkusativ-এ der → einen।"],
+["Sie hat ___ Schwester. (die Schwester)","eine","ein","einen","einer","die শব্দের Akkusativ-এ eine-ই থাকে।"],
+["___ heißt du?","Wie","Was","Wo","Wer","নাম জিজ্ঞেস করতে Wie heißt du?"],
+["___ wohnst du? — In Kolkata.","Wo","Woher","Wohin","Wann","থাকার জায়গা জিজ্ঞেস করতে Wo।"],
+["___ kommst du? — Aus Indien.","Woher","Wo","Wohin","Wie","কোথা থেকে এসেছেন — Woher।"],
+["___ gehst du? — In die Schule.","Wohin","Wo","Woher","Warum","কোথায় যাচ্ছেন (গন্তব্য) — Wohin।"],
+["Ich gehe ___ Schule.","in die","in der","in das","im","গন্তব্য বোঝাতে in + Akkusativ: in die Schule।"],
+["Er kommt ___ Deutschland.","aus","in","nach","von der","দেশ থেকে আসা বোঝাতে aus।"],
+["Wir fahren ___ Berlin.","nach","in","aus","zu der","শহরের নামের আগে যাওয়া বোঝাতে nach।"],
+["Das Buch liegt ___ dem Tisch.","auf","in","unter den","neben den","অবস্থান বোঝাতে auf + Dativ: auf dem Tisch।"],
+["Ich habe ___ Zeit.","keine","nicht","kein","keinen","die Zeit-এর অস্বীকৃতি: keine Zeit।"],
+["Er ist ___ Lehrer, er ist Arzt.","kein","nicht","keine","keinen","পেশার আগে অস্বীকৃতিতে kein বসে।"],
+["Sie kommt heute ___.","nicht","kein","keine","nichts","ক্রিয়ার অস্বীকৃতিতে nicht বসে।"],
+["___ ist das? — Das ist meine Mutter.","Wer","Was","Wo","Wie","ব্যক্তি সম্পর্কে জিজ্ঞেস করতে Wer।"],
+["Es ist 7 Uhr. Ich stehe ___.","auf","an","aus","ein","aufstehen = ঘুম থেকে ওঠা, auf শেষে যায়।"],
+["Am Montag ___ ich Deutsch.","lerne","lernt","lernen","lernst","ich-এর সঙ্গে lernen → lerne; সময় আগে এলেও ক্রিয়া দ্বিতীয় স্থানে।"],
+["Heute ___ wir ins Kino.","gehen","geht","gehe","gehst","wir-এর সঙ্গে gehen।"],
+["Ich kann gut Deutsch ___.","sprechen","spricht","gesprochen","spreche","können-এর পরে মূল ক্রিয়া শেষে: sprechen।"],
+["Er muss heute ___.","arbeiten","arbeitet","gearbeitet","arbeite","müssen-এর পরে Infinitiv শেষে বসে।"],
+["Möchtest du ___ Tee?","einen","ein","eine","einem","der Tee, Akkusativ-এ einen Tee।"],
+["Die Kinder spielen ___ Garten.","im","in den","in die","am","অবস্থান: in dem = im Garten।"],
+["___ alt bist du? — Ich bin 28.","Wie","Was","Wer","Wo","বয়স জিজ্ঞেস করতে Wie alt ...?"],
+["Das ist das Haus ___ Vaters.","meines","mein","meinem","meinen","Genitiv: des Vaters, তাই meines Vaters।"],
+["Ich gebe ___ Frau das Buch. (die Frau)","der","die","den","das","geben-এ যাকে দেওয়া হয় তিনি Dativ: der Frau।"]
+];
+DATA.A2.grammar=[
+["Gestern ___ ich ins Kino gegangen.","bin","habe","ist","war","gehen-এর Perfekt-এ sein বসে: ich bin gegangen।"],
+["Sie ___ einen Brief geschrieben.","hat","ist","haben","war","schreiben-এর Perfekt-এ haben: sie hat geschrieben।"],
+["Wir ___ gestern zu Hause geblieben.","sind","haben","ist","waren","bleiben-এর Perfekt-এ sein: wir sind geblieben।"],
+["Als Kind ___ ich oft krank.","war","bin","ist","wäre","sein-এর Präteritum: ich war।"],
+["Er ___ gestern keine Zeit.","hatte","hat","hätte","haben","haben-এর Präteritum: er hatte।"],
+["Ich ___ gestern nicht kommen, ich war krank.","konnte","kann","könnte","gekonnt","können-এর Präteritum: ich konnte।"],
+["Sie gibt ___ Kind ein Geschenk. (das Kind)","dem","das","den","der","Dativ-এ das Kind → dem Kind।"],
+["Ich helfe ___ Mann. (der Mann)","dem","den","der","das","helfen সবসময় Dativ নেয়: dem Mann।"],
+["Das Bild hängt ___ Wand. (die Wand)","an der","an die","an dem","in der","ঝুলে থাকা অবস্থান: an + Dativ, an der Wand।"],
+["Er hängt das Bild ___ Wand.","an die","an der","an dem","in die","ঝোলানোর গতি বোঝালে an + Akkusativ: an die Wand।"],
+["Berlin ist ___ als Kolkata im Winter.","kälter","kalt","kältesten","am kältesten","তুলনায় Komparativ: kälter als।"],
+["Das ist der ___ Berg in Deutschland.","höchste","höher","hoch","am höchsten","der-এর পরে Superlativ বিশেষণ: der höchste।"],
+["Ich bleibe zu Hause, ___ ich krank bin.","weil","dass","ob","wenn","কারণ বোঝাতে weil, ক্রিয়া শেষে যায়।"],
+["Er sagt, ___ er morgen kommt.","dass","weil","ob","als","বলার বিষয় বোঝাতে dass।"],
+["___ es morgen regnet, bleiben wir zu Hause.","Wenn","Als","Ob","Dass","ভবিষ্যতের শর্তে wenn।"],
+["Ich freue ___ auf den Urlaub.","mich","mir","sich","uns","sich freuen: ich freue mich।"],
+["Er wäscht ___ die Hände.","sich","ihm","ihn","seine","শরীরের অংশ থাকলে Dativ reflexive: er wäscht sich die Hände।"],
+["___ Sie bitte langsamer! (sprechen)","Sprechen","Sprich","Sprecht","Gesprochen","Sie-র Imperativ: Sprechen Sie ...!"],
+["___ mir bitte! (helfen, du)","Hilf","Helfe","Helft","Geholfen","du-র Imperativ: Hilf mir! (e → i বদলায়)।"],
+["Das ist ein ___ Haus. (groß, das Haus)","großes","große","großen","großer","ein + das শব্দ: ein großes Haus।"],
+["Sie trägt eine ___ Jacke. (rot, die Jacke)","rote","roten","roter","rotes","eine + die শব্দ Akkusativ: eine rote Jacke।"],
+["Er wohnt in einem ___ Haus. (alt)","alten","alte","altes","alter","in einem + Dativ বিশেষণে -en: alten।"],
+["Ich habe ihn gestern ___.","gesehen","sehen","sieht","sahen","Perfekt: habe ... gesehen।"],
+["Sie ist um 6 Uhr ___.","aufgestanden","aufstehen","aufsteht","aufgestandet","aufstehen-এর Partizip II: aufgestanden, সঙ্গে sein।"],
+["Wir treffen uns ___ 19 Uhr.","um","am","im","zu","ঘড়ির সময়ের আগে um বসে।"],
+["___ Montag habe ich einen Termin.","Am","Um","Im","Zu","সপ্তাহের দিনের আগে am।"],
+["Im Sommer fahre ich ___ Meer.","ans","am","in die","zum die","an das = ans Meer (গন্তব্য)।"],
+["Er interessiert sich für Musik, ___ er spielt Gitarre.","und","aber","oder","denn","দুটি তথ্য যোগ করতে und।"],
+["Sie ist müde, ___ sie arbeitet weiter.","aber","und","oder","denn","বিপরীত বোঝাতে aber।"],
+["Ich weiß nicht, ___ der Zug kommt.","wann","dass","weil","als","পরোক্ষ প্রশ্নে wann, ক্রিয়া শেষে।"]
+];
+DATA.B1.grammar=[
+["Das ist das Auto ___ Mannes.","des","der","dem","den","Genitiv পুংলিঙ্গ: des Mannes।"],
+["Wegen ___ Wetters bleiben wir zu Hause. (das Wetter)","des schlechten","dem schlechten","das schlechte","des schlechte","wegen + Genitiv: des schlechten Wetters।"],
+["Trotz ___ Regens gingen wir spazieren. (der Regen)","des","dem","den","der","trotz + Genitiv: trotz des Regens।"],
+["Während ___ Pause trinkt er Kaffee. (die Pause)","der","die","den","das","während + Genitiv স্ত্রীলিঙ্গ: während der Pause।"],
+["Der Student, ___ ich geholfen habe, ist nett.","dem","der","den","dessen","helfen Dativ নেয়, তাই Relativpronomen dem।"],
+["Die Stadt, in ___ ich wohne, ist groß.","der","die","den","das","in + Dativ (অবস্থান), die Stadt → in der।"],
+["Das ist der Kollege, ___ Auto kaputt ist.","dessen","deren","dem","den","মালিকানা বোঝাতে Genitiv Relativpronomen: dessen।"],
+["Er arbeitet als Pfleger in ___ Krankenhaus. (das)","einem","einen","ein","einer","in + Dativ: in einem Krankenhaus।"],
+["Sie kümmert sich ___ die Patienten.","um","für","an","über","sich kümmern um + Akkusativ।"],
+["Ich warte ___ eine Antwort.","auf","für","an","über","warten auf + Akkusativ।"],
+["Er denkt ___ seine Prüfung.","an","über","für","auf","denken an + Akkusativ।"],
+["Sie spricht ___ ihrem Lehrer.","mit","bei","von","zu","sprechen mit + Dativ।"],
+["Das hängt ___ deiner Entscheidung ab.","von","an","mit","für","abhängen von + Dativ।"],
+["Ich bin ___ dem Ergebnis zufrieden.","mit","von","für","an","zufrieden mit + Dativ।"],
+["Er hat Angst ___ Hunden.","vor","von","für","an","Angst haben vor + Dativ।"],
+["Sie interessiert sich ___ Geschichte.","für","an","über","auf","sich interessieren für + Akkusativ।"],
+["Es ist verboten, hier ___ rauchen.","zu","um","für","—","verboten sein + zu + Infinitiv।"],
+["Er hat vor, nächstes Jahr ___ heiraten.","zu","um","für","—","vorhaben + zu + Infinitiv: zu heiraten।"],
+["Statt ___ lernen, spielt er Computerspiele.","zu","um","ohne","für","statt ... zu = করার বদলে।"],
+["Ohne ___ fragen, ging er weg.","zu","um","statt","für","ohne ... zu = না করে।"],
+["Das Haus wurde 1990 ___.","gebaut","bauen","baute","gebautet","Passiv Präteritum: wurde gebaut।"],
+["Die Briefe werden morgen ___.","geschickt","schicken","schickte","geschickten","Passiv বর্তমান বহুবচন: werden geschickt।"],
+["Wenn ich reich ___, würde ich reisen.","wäre","bin","war","sei","sein-এর Konjunktiv II: wäre।"],
+["Ich wünschte, ich ___ mehr Zeit.","hätte","habe","hatte","haben","ইচ্ছা বোঝাতে Konjunktiv II: hätte।"],
+["Er tut, als ob er alles ___.","wüsste","weiß","wusste","wissen","als ob-এর পরে Konjunktiv II: wüsste।"],
+["Je ___ du lernst, desto besser sprichst du.","mehr","viel","meisten","am meisten","je mehr ... desto besser।"],
+["Sie ist ___ fleißig wie ihre Schwester.","so","als","desto","wie so","so ... wie = সমান তুলনা।"],
+["Nachdem wir ___ hatten, gingen wir.","gegessen","essen","aßen","gegessenen","nachdem + Plusquamperfekt: gegessen hatten।"],
+["Bevor er ___, rief er an.","kam","kommt","gekommen","käme","bevor-এর বাক্যে অতীতে Präteritum: kam।"],
+["Ich frage mich, ___ er Recht hat.","ob","dass","weil","wenn","নিজেকে প্রশ্ন: ob (কিনা)।"]
+];
+DATA.B2.grammar=[
+["___ er krank war, ging er zur Arbeit.","Obwohl","Weil","Damit","Sodass","বিপরীত সত্ত্বেও বোঝাতে obwohl, ক্রিয়া শেষে।"],
+["Er war krank. ___ ging er zur Arbeit.","Trotzdem","Obwohl","Weil","Damit","trotzdem প্রধান বাক্যে, ক্রিয়া দ্বিতীয় স্থানে।"],
+["Es regnete stark, ___ das Fest ausfiel.","sodass","obwohl","damit","statt","ফলাফল বোঝাতে sodass।"],
+["Sie lernt viel, ___ sie die Prüfung besteht.","damit","sodass","obwohl","weil","উদ্দেশ্য বোঝাতে damit।"],
+["___ nur die Kosten stiegen, sondern auch die Mieten.","Nicht","Kein","Weder","Entweder","nicht nur ... sondern auch।"],
+["Er spricht ___ Deutsch ___ Englisch.","sowohl ... als auch","weder ... noch","entweder ... oder","je ... desto","দুটোই বোঝাতে sowohl ... als auch।"],
+["Sie trinkt ___ Kaffee ___ Tee.","weder ... noch","sowohl ... als auch","entweder ... oder","nicht nur","কোনোটাই নয়: weder ... noch।"],
+["Die Regierung kündigte an, die Steuern ___ senken.","zu","um","für","—","ankündigen + zu + Infinitiv।"],
+["Es ist kaum ___, dass er kommt.","anzunehmen","annehmen","angenommen","anzunehmende","sein + zu-Infinitiv ধাঁচ: ist anzunehmen।"],
+["Die ___ steigenden Preise belasten viele Familien.","stark","starken","starkem","stärker","বিশেষণের আগে ক্রিয়াবিশেষণ stark, রূপ বদলায় না।"],
+["Ein ___ ausgebildeter Pfleger findet leicht Arbeit.","gut","guter","guten","gutem","ausgebildeter-এর আগে gut অব্যয় রূপে থাকে।"],
+["Der Bericht, ___ gestern veröffentlicht wurde, ist wichtig.","der","den","dem","dessen","der Bericht কর্তা, Relativpronomen der।"],
+["Die Maßnahmen, ___ ergriffen wurden, zeigen Wirkung.","die","der","den","das","die Maßnahmen বহুবচন কর্তা, তাই die।"],
+["Man sagt, die Firma ___ neue Mitarbeiter ein.","stelle","stellt","stellte","stellen","পরোক্ষ উক্তিতে Konjunktiv I: sie stelle ein।"],
+["Sie sagten, sie ___ keine Zeit.","hätten","haben","hätte","habet","বহুবচনে Konjunktiv I ও II একই হলে hätten ব্যবহার হয়।"],
+["Das Problem lässt sich leicht ___.","lösen","gelöst","löst","lösend","sich lassen + Infinitiv = করা যায়: lässt sich lösen।"],
+["Er ließ sein Auto ___.","reparieren","repariert","reparierte","reparierend","lassen + Infinitiv: ließ reparieren।"],
+["___ der neuen Technik ist die Arbeit leichter.","Dank","Wegen","Trotz","Statt","ইতিবাচক কারণে dank + Genitiv/Dativ।"],
+["___ aller Warnungen fuhr er zu schnell.","Trotz","Wegen","Dank","Durch","সত্ত্বেও বোঝাতে trotz।"],
+["Im Hinblick ___ die Prüfung lernt sie viel.","auf","für","an","über","im Hinblick auf + Akkusativ = বিবেচনা করে।"],
+["Er ist ___ verantwortlich, die Patienten zu betreuen.","dafür","davon","darüber","daran","verantwortlich für → dafür।"],
+["Sie freut sich ___, dass sie bestanden hat.","darüber","darauf","dafür","davon","ঘটে যাওয়া বিষয়ে freuen über → darüber, dass ...।"],
+["Ich denke ___, morgen zu kommen.","daran","darüber","dafür","davon","denken an → daran + zu-Infinitiv।"],
+["Es kommt ___ an, wie viel Zeit wir haben.","darauf","dafür","davon","darüber","es kommt darauf an = নির্ভর করে।"],
+["Je ___ die Ausbildung, desto besser die Chancen.","besser","gut","besten","am besten","je besser ... desto besser।"],
+["___ mehr man übt, desto sicherer wird man.","Je","So","Als","Wie","je ... desto গঠন।"],
+["Die Zahl der Bewerber ist ___ gestiegen.","deutlich","deutliche","deutlichen","deutlicher","ক্রিয়াকে বিশেষিত করতে deutlich, রূপ বদলায় না।"],
+["Er gilt ___ erfahrener Experte.","als","wie","für","zu","gelten als = হিসেবে গণ্য হওয়া।"],
+["Sie wurde ___ Leiterin ernannt.","zur","als","wie","für","ernennen zu + Dativ: zur Leiterin।"],
+["Kaum ___ er angekommen, begann die Besprechung.","war","ist","hatte","wäre","kaum ... , ক্রিয়া আগে: Kaum war er angekommen।"]
+];
+</script>
+<script>
+/* ---------- Reading (Lesen) ---------- */
+DATA.A1.reading=[
+["Anitas Tag","Anita steht um 6 Uhr auf. Sie trinkt Tee und isst Brot. Um 8 Uhr geht sie zur Schule. Am Nachmittag lernt sie Deutsch. Am Abend kocht sie Reis und Fisch.",[
+["Wann steht Anita auf?","Um 6 Uhr","Um 8 Uhr","Am Abend","Am Nachmittag","লেখায় আছে: Anita steht um 6 Uhr auf।"],
+["Was trinkt Anita am Morgen?","Tee","Kaffee","Milch","Wasser","Sie trinkt Tee — সকালে সে চা পান করে।"],
+["Was macht Anita am Abend?","Sie kocht Reis und Fisch","Sie geht zur Schule","Sie lernt Deutsch","Sie schläft","Am Abend kocht sie Reis und Fisch।"]]],
+["Familie Roy","Herr Roy ist Lehrer. Seine Frau ist Ärztin. Sie haben zwei Kinder, einen Sohn und eine Tochter. Die Familie wohnt in einer Wohnung in Kolkata. Am Sonntag gehen sie in den Park.",[
+["Was ist Herr Roy von Beruf?","Lehrer","Arzt","Student","Verkäufer","Herr Roy ist Lehrer — তিনি শিক্ষক।"],
+["Wie viele Kinder hat die Familie?","Zwei","Eins","Drei","Vier","Sie haben zwei Kinder — দুটি সন্তান।"],
+["Wohin geht die Familie am Sonntag?","In den Park","In die Schule","Ins Kino","Auf den Markt","Am Sonntag gehen sie in den Park।"]]],
+["Im Supermarkt","Rahul kauft im Supermarkt ein. Er braucht Reis, Eier und Milch. Der Reis kostet 2 Euro, die Eier kosten 3 Euro. Rahul bezahlt an der Kasse und geht nach Hause.",[
+["Was braucht Rahul?","Reis, Eier und Milch","Brot und Käse","Fisch und Fleisch","Obst und Tee","Er braucht Reis, Eier und Milch।"],
+["Wie viel kosten die Eier?","3 Euro","2 Euro","5 Euro","1 Euro","Die Eier kosten 3 Euro।"],
+["Wo bezahlt Rahul?","An der Kasse","Im Park","Zu Hause","Am Bahnhof","Rahul bezahlt an der Kasse — ক্যাশ কাউন্টারে।"]]],
+["Ein Brief","Liebe Maria,\nich wohne jetzt in Berlin. Meine Wohnung ist klein, aber schön. Ich lerne jeden Tag Deutsch und habe viele neue Freunde. Im Sommer besuche ich dich.\nDein Karim",[
+["Wo wohnt Karim jetzt?","In Berlin","In Kolkata","Bei Maria","In München","Ich wohne jetzt in Berlin।"],
+["Wie ist Karims Wohnung?","Klein, aber schön","Groß und alt","Teuer","Neu und groß","Meine Wohnung ist klein, aber schön।"],
+["Wann besucht Karim Maria?","Im Sommer","Im Winter","Am Sonntag","Heute","Im Sommer besuche ich dich।"]]],
+["Das Wetter","Heute ist es kalt und es regnet. Die Sonne scheint nicht. Morgen wird es warm und sonnig. Am Wochenende fahren viele Familien ans Meer.",[
+["Wie ist das Wetter heute?","Kalt und regnerisch","Warm und sonnig","Heiß","Schön","Heute ist es kalt und es regnet।"],
+["Wie wird das Wetter morgen?","Warm und sonnig","Kalt","Regnerisch","Windig","Morgen wird es warm und sonnig।"],
+["Wohin fahren viele Familien am Wochenende?","Ans Meer","In die Berge","In die Stadt","Nach Hause","Viele Familien fahren ans Meer।"]]],
+["Beim Arzt","Frau Das ist krank. Sie hat Fieber und Kopfschmerzen. Sie geht zum Arzt. Der Arzt sagt: „Trinken Sie viel Wasser und bleiben Sie drei Tage zu Hause.“",[
+["Was hat Frau Das?","Fieber und Kopfschmerzen","Bauchschmerzen","Einen Unfall","Hunger","Sie hat Fieber und Kopfschmerzen।"],
+["Wohin geht Frau Das?","Zum Arzt","In die Apotheke","Ins Krankenhaus","Nach Hause","Sie geht zum Arzt।"],
+["Wie lange soll sie zu Hause bleiben?","Drei Tage","Einen Tag","Eine Woche","Zwei Tage","Bleiben Sie drei Tage zu Hause।"]]]
+];
+DATA.A1.dialogue=[
+["— Guten Tag! Wie heißen Sie?\n— ___","Ich heiße Sourav Mandal.","Ich wohne in Kolkata.","Ich bin 28 Jahre alt.","Mir geht es gut.","নামের প্রশ্নে উত্তর: Ich heiße ...।"],
+["— Woher kommen Sie?\n— ___","Ich komme aus Indien.","Ich gehe nach Hause.","Ich wohne hier.","Ich spreche Deutsch.","Woher = কোথা থেকে, উত্তর aus Indien।"],
+["— Wie geht es Ihnen?\n— ___","Danke, gut. Und Ihnen?","Ich heiße Anna.","Ich bin Lehrerin.","Auf Wiedersehen!","কুশল জিজ্ঞেস করলে: Danke, gut।"],
+["— Was kostet das Brot?\n— ___","Es kostet zwei Euro.","Es ist frisch.","Ich kaufe es.","Danke schön.","দাম জিজ্ঞেস করলে Es kostet ...।"],
+["— Entschuldigung, wo ist der Bahnhof?\n— ___","Gehen Sie geradeaus, dann links.","Ich fahre mit dem Zug.","Der Zug kommt um 9 Uhr.","Ja, gern.","পথ নির্দেশ: geradeaus, dann links।"],
+["— Möchten Sie Kaffee?\n— ___","Ja, gern. Mit Milch, bitte.","Ich trinke gestern Kaffee.","Kaffee ist heiß.","Nein, ich bin müde.","প্রস্তাবে রাজি হতে: Ja, gern।"],
+["— Wie spät ist es?\n— ___","Es ist halb acht.","Es ist Montag.","Ich habe Zeit.","Um acht Uhr.","সময় জিজ্ঞেস করলে Es ist ...।"],
+["— Sprichst du Deutsch?\n— ___","Ja, ein bisschen.","Ich lerne gestern.","Deutsch ist eine Sprache.","Danke, gut.","Ja, ein bisschen = হ্যাঁ, অল্প অল্প।"],
+["— Auf Wiedersehen, Frau Roy!\n— ___","Auf Wiedersehen! Bis morgen.","Guten Morgen!","Ich heiße Roy.","Danke, gut.","বিদায়ে Auf Wiedersehen বলতে হয়।"],
+["— Kann ich Ihnen helfen?\n— ___","Ja, ich suche ein Buch.","Ich helfe Ihnen.","Nein, ich bin Verkäufer.","Das Buch ist alt.","দোকানে সাহায্যের প্রস্তাবে: Ja, ich suche ...।"],
+["— Wann beginnt der Kurs?\n— ___","Am Montag um 9 Uhr.","In der Schule.","Der Kurs ist gut.","Ich lerne Deutsch.","কখন শুরু — Am Montag um 9 Uhr।"],
+["— Ist das dein Handy?\n— ___","Nein, das ist ihr Handy.","Ja, ich telefoniere.","Das Handy ist neu.","Ich habe kein Geld.","Nein, das ist ihr Handy — না, ওটা তার।"],
+["— Was machst du am Wochenende?\n— ___","Ich besuche meine Familie.","Ich habe gestern gearbeitet.","Am Wochenende ist Sonntag.","Ich bin müde.","ভবিষ্যৎ পরিকল্পনা: Ich besuche meine Familie।"],
+["— Entschuldigung, wie komme ich zum Markt?\n— ___","Nehmen Sie den Bus Nummer 5.","Der Markt ist groß.","Ich kaufe Gemüse.","Ja, bitte.","পথ জানতে চাইলে বাস নেওয়ার পরামর্শ মানানসই।"],
+["— Hast du heute Zeit?\n— ___","Nein, ich muss arbeiten.","Ja, ich habe gestern Zeit.","Die Zeit ist kurz.","Es ist 7 Uhr.","Nein, ich muss arbeiten — সময় নেই।"],
+["— Guten Appetit!\n— ___","Danke, gleichfalls!","Guten Morgen!","Auf Wiedersehen!","Ja, gern.","খাবারের শুভেচ্ছায় জবাব: Danke, gleichfalls!"]
+];
+
+DATA.A2.reading=[
+["Urlaub in den Bergen","Letzten Sommer ist Familie Sen in die Berge gefahren. Sie haben in einem kleinen Hotel gewohnt. Jeden Tag sind sie gewandert und haben Fotos gemacht. Das Wetter war schön, nur an einem Tag hat es geregnet.",[
+["Wohin ist Familie Sen gefahren?","In die Berge","Ans Meer","In eine große Stadt","Nach Berlin","Familie Sen ist in die Berge gefahren।"],
+["Wo haben sie gewohnt?","In einem kleinen Hotel","Bei Freunden","In einer Wohnung","Im Zelt","Sie haben in einem kleinen Hotel gewohnt।"],
+["Wie war das Wetter?","Meistens schön","Immer schlecht","Sehr kalt","Es hat jeden Tag geregnet","Das Wetter war schön, nur an einem Tag hat es geregnet।"]]],
+["Ein neuer Job","Arjun hat eine neue Arbeit gefunden. Er arbeitet jetzt in einem Krankenhaus als Pfleger. Die Arbeit beginnt um 7 Uhr morgens. Seine Kollegen sind freundlich und helfen ihm gern.",[
+["Wo arbeitet Arjun jetzt?","In einem Krankenhaus","In einer Schule","In einem Büro","In einem Geschäft","Er arbeitet in einem Krankenhaus als Pfleger।"],
+["Wann beginnt seine Arbeit?","Um 7 Uhr morgens","Um 9 Uhr","Am Abend","Am Nachmittag","Die Arbeit beginnt um 7 Uhr morgens।"],
+["Wie sind seine Kollegen?","Freundlich","Streng","Müde","Neu","Seine Kollegen sind freundlich।"]]],
+["E-Mail an einen Freund","Lieber Tom,\ngestern bin ich in München angekommen. Die Stadt ist groß und schön. Ich habe schon ein Zimmer gefunden, aber es ist teuer. Morgen beginnt mein Deutschkurs. Ich freue mich sehr!\nViele Grüße, Priya",[
+["Wann ist Priya in München angekommen?","Gestern","Heute","Morgen","Letzte Woche","Gestern bin ich in München angekommen।"],
+["Wie ist Priyas Zimmer?","Teuer","Billig","Klein und dunkel","Neu","Es ist teuer — ঘরটি দামি।"],
+["Was beginnt morgen?","Ihr Deutschkurs","Ihre Arbeit","Ihr Urlaub","Ihre Reise","Morgen beginnt mein Deutschkurs।"]]],
+["Gesund leben","Viele Menschen wollen gesund leben. Sie essen viel Gemüse und Obst und trinken Wasser statt Cola. Sport ist auch wichtig: Man soll jeden Tag 30 Minuten laufen oder Fahrrad fahren.",[
+["Was soll man statt Cola trinken?","Wasser","Kaffee","Saft","Milch","Sie trinken Wasser statt Cola।"],
+["Wie lange soll man jeden Tag Sport machen?","30 Minuten","Eine Stunde","10 Minuten","Zwei Stunden","Jeden Tag 30 Minuten laufen oder Fahrrad fahren।"],
+["Was essen gesunde Menschen viel?","Gemüse und Obst","Fleisch und Käse","Kuchen","Fast Food","Sie essen viel Gemüse und Obst।"]]],
+["Am Flughafen","Frau Khan fliegt nach Frankfurt. Ihr Flug geht um 10 Uhr. Sie muss zwei Stunden früher am Flughafen sein. In ihrem Koffer sind Kleider und Geschenke für ihre Familie.",[
+["Wohin fliegt Frau Khan?","Nach Frankfurt","Nach München","Nach Kolkata","Nach Berlin","Frau Khan fliegt nach Frankfurt।"],
+["Wann geht ihr Flug?","Um 10 Uhr","Um 8 Uhr","Um 12 Uhr","Am Abend","Ihr Flug geht um 10 Uhr।"],
+["Was ist in ihrem Koffer?","Kleider und Geschenke","Bücher und Essen","Nur Schuhe","Ein Computer","In ihrem Koffer sind Kleider und Geschenke।"]]],
+["Ein Fest im Dorf","Am Samstag gibt es ein Fest im Dorf. Alle Nachbarn kommen und bringen Essen mit. Es gibt Musik und die Kinder spielen zusammen. Das Fest beginnt um 16 Uhr auf dem Marktplatz.",[
+["Wann ist das Fest?","Am Samstag","Am Sonntag","Am Freitag","Heute","Am Samstag gibt es ein Fest im Dorf।"],
+["Was bringen die Nachbarn mit?","Essen","Geschenke","Musik","Stühle","Alle Nachbarn bringen Essen mit।"],
+["Wo beginnt das Fest?","Auf dem Marktplatz","In der Schule","Im Park","Zu Hause","Das Fest beginnt auf dem Marktplatz।"]]]
+];
+DATA.A2.dialogue=[
+["— Entschuldigung, ich habe einen Termin um 10 Uhr.\n— ___","Nehmen Sie bitte Platz, der Arzt kommt gleich.","Der Termin war gestern.","Ich bin krank.","Gute Besserung!","অপেক্ষা করতে বলা: Nehmen Sie bitte Platz।"],
+["— Ich möchte ein Zimmer für zwei Nächte.\n— ___","Gern. Mit Frühstück oder ohne?","Das Zimmer ist besetzt.","Gute Reise!","Hier ist Ihr Schlüssel nicht.","হোটেলে জিজ্ঞেস করা হয়: Mit Frühstück oder ohne?"],
+["— Der Zug hat Verspätung.\n— ___","Oh nein! Wann kommt er an?","Der Zug ist schnell.","Ich fahre gern Zug.","Gute Fahrt!","ট্রেন দেরি হলে জিজ্ঞেস করা হয় কখন পৌঁছাবে।"],
+["— Kannst du mir bitte helfen? Die Tasche ist schwer.\n— ___","Natürlich, ich trage sie für dich.","Die Tasche ist neu.","Ich habe keine Tasche.","Danke für die Hilfe.","সাহায্যের অনুরোধে: Natürlich, ich trage sie।"],
+["— Wie war dein Urlaub?\n— ___","Wunderbar! Das Wetter war toll.","Ich fahre morgen in Urlaub.","Der Urlaub kostet viel.","Ich habe keinen Urlaub.","অতীতের ছুটি সম্পর্কে: Wunderbar!"],
+["— Ich habe Kopfschmerzen.\n— ___","Du solltest dich ausruhen und Wasser trinken.","Guten Appetit!","Herzlichen Glückwunsch!","Auf Wiedersehen!","মাথাব্যথায় পরামর্শ: বিশ্রাম ও জল পান।"],
+["— Möchten Sie bar oder mit Karte zahlen?\n— ___","Mit Karte, bitte.","Ich habe kein Geld gestern.","Die Karte ist neu.","Danke, gleichfalls.","কার্ডে পেমেন্ট: Mit Karte, bitte।"],
+["— Warum lernst du Deutsch?\n— ___","Weil ich in Deutschland arbeiten möchte.","Ich lerne gestern Deutsch.","Deutsch ist schwer.","Am Montag.","কারণ বলতে weil দিয়ে উত্তর।"],
+["— Alles Gute zum Geburtstag!\n— ___","Vielen Dank! Das ist lieb von dir.","Gute Besserung!","Guten Appetit!","Viel Erfolg!","জন্মদিনের শুভেচ্ছায় ধন্যবাদ জানাতে হয়।"],
+["— Der Computer funktioniert nicht.\n— ___","Hast du ihn neu gestartet?","Der Computer ist neu.","Ich kaufe einen Computer.","Gute Idee!","সমস্যা সমাধানের প্রশ্ন: neu gestartet?"],
+["— Darf ich das Fenster öffnen?\n— ___","Ja, natürlich. Es ist warm hier.","Nein, ich öffne gestern.","Das Fenster ist groß.","Danke für das Fenster.","অনুমতি চাইলে: Ja, natürlich।"],
+["— Ich suche eine Wohnung in der Nähe vom Bahnhof.\n— ___","Wie viele Zimmer brauchen Sie?","Die Wohnung ist schön.","Ich wohne am Bahnhof.","Gute Reise!","বাসা খুঁজলে ঘরের সংখ্যা জিজ্ঞেস করা হয়।"],
+["— Hast du die E-Mail schon gelesen?\n— ___","Nein, ich lese sie heute Abend.","Ja, ich schreibe sie morgen.","Die E-Mail ist lang.","Ich habe kein Handy gestern.","Nein, ich lese sie heute Abend।"],
+["— Es tut mir leid, ich komme zu spät.\n— ___","Kein Problem, der Bus war auch zu spät.","Guten Morgen!","Herzlichen Glückwunsch!","Auf Wiedersehen!","দেরির জন্য ক্ষমা চাইলে: Kein Problem।"],
+["— Was empfehlen Sie? Ich esse kein Fleisch.\n— ___","Der Fisch ist heute sehr frisch.","Das Fleisch ist gut.","Ich esse gern Fleisch.","Die Speisekarte ist neu.","মাংস না খেলে মাছের পরামর্শ মানানসই।"],
+["— Viel Erfolg bei der Prüfung!\n— ___","Danke, ich habe viel gelernt.","Gute Besserung!","Guten Appetit!","Alles Gute zum Geburtstag!","পরীক্ষার শুভকামনায় ধন্যবাদ জানাতে হয়।"]
+];
+</script>
+<script>
+DATA.B1.reading=[
+["Ausbildung in Deutschland","Immer mehr junge Menschen aus Indien machen eine Ausbildung in Deutschland, zum Beispiel als Pflegekraft. Die Ausbildung dauert drei Jahre. Man lernt in der Schule und arbeitet gleichzeitig im Krankenhaus. Dafür bekommt man jeden Monat Geld. Wichtig ist: Man muss gut Deutsch sprechen, mindestens auf dem Niveau B1 oder B2.",[
+["Wie lange dauert die Ausbildung?","Drei Jahre","Zwei Jahre","Ein Jahr","Vier Jahre","Die Ausbildung dauert drei Jahre।"],
+["Wo arbeitet man während der Ausbildung?","Im Krankenhaus","Nur zu Hause","In einer Fabrik","Im Büro","Man arbeitet gleichzeitig im Krankenhaus।"],
+["Welches Deutschniveau braucht man mindestens?","B1 oder B2","A1","A2","C1","Mindestens auf dem Niveau B1 oder B2।"]]],
+["Umwelt im Alltag","Viele Deutsche trennen ihren Müll: Papier, Glas und Plastik kommen in verschiedene Tonnen. Außerdem fahren viele Menschen mit dem Fahrrad zur Arbeit, weil es gesund ist und die Umwelt schützt. In Supermärkten muss man für Plastiktüten bezahlen, deshalb bringen viele Kunden eigene Taschen mit.",[
+["Warum trennen die Menschen ihren Müll?","Damit er recycelt werden kann","Weil es Pflicht ist zu Hause","Weil die Tonnen schön sind","Weil es Geld kostet","আবর্জনা আলাদা করা হয় যাতে পুনর্ব্যবহার করা যায় — লেখার মূল ভাব।"],
+["Warum fahren viele mit dem Fahrrad?","Es ist gesund und schützt die Umwelt","Es ist schneller als der Zug","Autos sind verboten","Fahrräder sind teuer","Weil es gesund ist und die Umwelt schützt।"],
+["Warum bringen Kunden eigene Taschen mit?","Plastiktüten kosten Geld","Taschen sind schöner","Es gibt keine Tüten","Der Supermarkt ist weit","Für Plastiktüten muss man bezahlen, deshalb eigene Taschen।"]]],
+["Gesundheit und Bewegung","Ärzte sagen: Wer sich jeden Tag bewegt, bleibt länger gesund. Schon 30 Minuten Spazierengehen hilft dem Herz. Auch die Ernährung ist wichtig. Zu viel Zucker und Fett machen krank. Wer genug schläft und wenig Stress hat, fühlt sich besser und kann sich besser konzentrieren.",[
+["Was hilft dem Herz laut Text?","Tägliche Bewegung","Viel Zucker","Wenig Schlaf","Viel Stress","Schon 30 Minuten Spazierengehen hilft dem Herz।"],
+["Was macht laut Text krank?","Zu viel Zucker und Fett","Gemüse","Bewegung","Schlaf","Zu viel Zucker und Fett machen krank।"],
+["Wer kann sich besser konzentrieren?","Wer genug schläft und wenig Stress hat","Wer viel arbeitet","Wer wenig isst","Wer viel Kaffee trinkt","Wer genug schläft und wenig Stress hat, kann sich besser konzentrieren।"]]],
+["Handy in der Schule","In vielen Schulen dürfen Schüler im Unterricht kein Handy benutzen. Lehrer sagen, dass Handys die Konzentration stören. Manche Eltern sind dagegen: Sie wollen ihre Kinder immer erreichen können. Experten meinen, klare Regeln sind wichtiger als ein komplettes Verbot.",[
+["Warum sind Lehrer gegen Handys im Unterricht?","Sie stören die Konzentration","Sie sind teuer","Sie sind laut","Sie sind neu","Handys stören die Konzentration।"],
+["Warum sind manche Eltern gegen ein Verbot?","Sie wollen ihre Kinder erreichen","Sie mögen Handys","Sie arbeiten in der Schule","Sie haben keine Zeit","Sie wollen ihre Kinder immer erreichen können।"],
+["Was meinen Experten?","Klare Regeln sind wichtiger als ein Verbot","Handys sollten verboten werden","Schüler brauchen Handys","Eltern haben immer Recht","Klare Regeln sind wichtiger als ein komplettes Verbot।"]]],
+["Ein Brief an die Hausverwaltung","Sehr geehrte Damen und Herren,\nseit einer Woche funktioniert die Heizung in meiner Wohnung nicht. Es ist sehr kalt, besonders nachts. Ich habe schon zweimal angerufen, aber niemand ist gekommen. Bitte schicken Sie schnell einen Techniker.\nMit freundlichen Grüßen\nS. Mandal",[
+["Was ist das Problem in der Wohnung?","Die Heizung funktioniert nicht","Das Wasser ist kalt","Die Tür ist kaputt","Das Fenster ist offen","Die Heizung funktioniert nicht।"],
+["Seit wann gibt es das Problem?","Seit einer Woche","Seit gestern","Seit einem Monat","Seit heute","Seit einer Woche funktioniert die Heizung nicht।"],
+["Was möchte der Schreiber?","Einen Techniker","Eine neue Wohnung","Geld zurück","Einen Termin beim Arzt","Bitte schicken Sie schnell einen Techniker।"]]],
+["Arbeiten von zu Hause","Seit einigen Jahren arbeiten viele Menschen von zu Hause aus. Das hat Vorteile: Man spart Zeit und Geld für den Weg zur Arbeit. Aber es gibt auch Nachteile. Manche fühlen sich allein und vermissen ihre Kollegen. Deshalb bieten viele Firmen eine Mischung an: zwei Tage zu Hause, drei Tage im Büro.",[
+["Welchen Vorteil hat Arbeiten von zu Hause?","Man spart Zeit und Geld","Man verdient mehr","Man arbeitet weniger","Man hat mehr Kollegen","Man spart Zeit und Geld für den Weg।"],
+["Welchen Nachteil nennt der Text?","Man fühlt sich allein","Man ist müde","Man verdient weniger","Man hat kein Internet","Manche fühlen sich allein und vermissen ihre Kollegen।"],
+["Was bieten viele Firmen an?","Eine Mischung aus Zuhause und Büro","Nur Zuhause","Nur Büro","Mehr Urlaub","Zwei Tage zu Hause, drei Tage im Büro।"]]]
+];
+DATA.B1.dialogue=[
+["— Ich würde gern einen Termin beim Zahnarzt machen.\n— ___","Gern. Passt Ihnen Donnerstag um 15 Uhr?","Der Zahnarzt ist krank gestern.","Ihre Zähne sind gesund.","Gute Besserung!","Termin-এর প্রস্তাবে সময় জিজ্ঞেস করা হয়।"],
+["— Könnten Sie mir bitte erklären, wie das funktioniert?\n— ___","Natürlich, ich zeige es Ihnen Schritt für Schritt.","Das funktioniert gestern.","Ich weiß es auch nicht nie.","Viel Erfolg!","ব্যাখ্যা চাইলে ধাপে ধাপে দেখানোর উত্তর মানানসই।"],
+["— Ich bin mit der Arbeit noch nicht fertig.\n— ___","Kein Problem, Sie haben noch bis Freitag Zeit.","Die Arbeit ist schön.","Guten Appetit!","Herzlichen Glückwunsch!","সময় বাড়িয়ে দেওয়ার উত্তর: bis Freitag Zeit।"],
+["— Was halten Sie von dem Vorschlag?\n— ___","Ich finde ihn gut, aber er ist zu teuer.","Der Vorschlag ist gestern.","Ich halte nichts in der Hand.","Auf Wiedersehen!","মতামত চাইলে: Ich finde ihn gut, aber ...।"],
+["— Entschuldigung, ich habe mich verlaufen.\n— ___","Kein Problem. Wohin möchten Sie denn?","Sie laufen schnell.","Der Weg ist lang gestern.","Gute Reise!","পথ হারালে গন্তব্য জিজ্ঞেস করা হয়।"],
+["— Der Patient hat starke Schmerzen.\n— ___","Ich rufe sofort den Arzt.","Der Patient schläft gestern.","Guten Appetit!","Alles Gute!","রোগীর ব্যথায় সঙ্গে সঙ্গে ডাক্তার ডাকতে হয়।"],
+["— Hätten Sie Lust, am Wochenende mitzukommen?\n— ___","Gern, aber ich muss zuerst meine Familie fragen.","Ich komme gestern mit.","Das Wochenende ist kurz.","Nein, ich habe Lust nie.","প্রস্তাবে রাজি হলেও পরিবারকে জিজ্ঞেস করার কথা বলা যায়।"],
+["— Ich habe die Prüfung leider nicht bestanden.\n— ___","Das tut mir leid. Beim nächsten Mal schaffst du es!","Herzlichen Glückwunsch!","Guten Appetit!","Viel Spaß!","ব্যর্থতায় সান্ত্বনা: Beim nächsten Mal schaffst du es!"],
+["— Können wir die Besprechung auf morgen verschieben?\n— ___","Ja, morgen um 10 Uhr passt mir gut.","Die Besprechung war gestern schön.","Ich verschiebe nie.","Gute Nacht!","সভা পেছানোর প্রস্তাবে নতুন সময় দেওয়া হয়।"],
+["— Ich interessiere mich für die Stelle als Pfleger.\n— ___","Schicken Sie uns bitte Ihren Lebenslauf.","Die Stelle ist schön.","Ich bin Pfleger gestern.","Viel Erfolg nie!","চাকরিতে আগ্রহ দেখালে Lebenslauf পাঠাতে বলা হয়।"],
+["— Das Essen ist heute leider kalt.\n— ___","Entschuldigung, ich bringe Ihnen sofort ein neues.","Das Essen war gestern warm.","Guten Appetit trotzdem nie!","Ich koche gern.","অভিযোগে ক্ষমা চেয়ে নতুন খাবার আনার কথা বলতে হয়।"],
+["— Wie lange dauert die Fahrt nach Berlin?\n— ___","Etwa vier Stunden mit dem Zug.","Berlin ist groß.","Ich fahre gestern.","Gute Fahrt nie!","সময়কালের প্রশ্নে: Etwa vier Stunden।"],
+["— Ich muss mich krankmelden.\n— ___","Gute Besserung! Ruhen Sie sich gut aus.","Herzlichen Glückwunsch!","Guten Appetit!","Viel Spaß bei der Arbeit!","অসুস্থতার খবরে Gute Besserung বলতে হয়।"],
+["— Darf ich Sie etwas fragen?\n— ___","Selbstverständlich, fragen Sie nur.","Nein, ich frage gestern.","Die Frage ist schwer nie.","Auf Wiedersehen!","অনুমতি চাইলে: Selbstverständlich।"],
+["— Ich habe mein Portemonnaie verloren.\n— ___","Oh je! Haben Sie schon bei der Polizei angerufen?","Das Portemonnaie ist neu.","Guten Appetit!","Herzlichen Glückwunsch!","মানিব্যাগ হারালে পুলিশে জানানোর পরামর্শ।"],
+["— Vielen Dank für Ihre Hilfe!\n— ___","Gern geschehen, jederzeit wieder.","Danke gleichfalls nie.","Ich helfe gestern.","Auf Wiedersehen nie!","ধন্যবাদের জবাবে: Gern geschehen।"]
+];
+
+DATA.B2.reading=[
+["Pflegekräfte gesucht","In Deutschland fehlen Tausende Pflegekräfte. Krankenhäuser und Pflegeheime suchen deshalb auch Fachkräfte aus dem Ausland. Wer eine Ausbildung als Pflegekraft hat und gut Deutsch spricht, hat gute Chancen. Allerdings muss die Ausbildung in Deutschland anerkannt werden. Dieser Prozess kann mehrere Monate dauern. Experten fordern, die Anerkennung schneller und einfacher zu machen.",[
+["Warum suchen Krankenhäuser Fachkräfte aus dem Ausland?","In Deutschland fehlen Pflegekräfte","Ausländische Kräfte sind billiger","Es gibt zu viele Krankenhäuser","Die Ausbildung ist zu kurz","In Deutschland fehlen Tausende Pflegekräfte।"],
+["Was muss vor der Arbeit geschehen?","Die Ausbildung muss anerkannt werden","Man muss ein Haus kaufen","Man muss drei Jahre warten","Man muss eine neue Ausbildung machen","Die Ausbildung muss in Deutschland anerkannt werden।"],
+["Was fordern Experten?","Eine schnellere Anerkennung","Mehr Krankenhäuser","Weniger Ausbildung","Höhere Preise","Experten fordern, die Anerkennung schneller zu machen।"]]],
+["Klimawandel und Verantwortung","Der Klimawandel betrifft alle Länder, aber nicht alle sind gleich verantwortlich. Industrieländer haben über viele Jahre die meisten Treibhausgase produziert. Heute leiden besonders arme Länder unter Dürren und Überschwemmungen. Deshalb diskutieren Politiker darüber, wie reiche Länder ärmere unterstützen können — zum Beispiel mit Geld für erneuerbare Energien.",[
+["Wer hat die meisten Treibhausgase produziert?","Die Industrieländer","Die armen Länder","Alle gleich viel","Niemand","Industrieländer haben die meisten Treibhausgase produziert।"],
+["Wer leidet besonders unter den Folgen?","Arme Länder","Reiche Länder","Nur Europa","Niemand","Besonders arme Länder leiden unter Dürren und Überschwemmungen।"],
+["Wie können reiche Länder helfen?","Mit Geld für erneuerbare Energien","Mit mehr Autos","Mit weniger Schulen","Gar nicht","Zum Beispiel mit Geld für erneuerbare Energien।"]]],
+["Künstliche Intelligenz am Arbeitsplatz","Künstliche Intelligenz verändert viele Berufe. Einfache, sich wiederholende Aufgaben übernimmt zunehmend der Computer. Gleichzeitig entstehen neue Berufe, für die man technisches Wissen braucht. Experten betonen: Nicht die Technik selbst ist das Problem, sondern die Frage, ob Arbeitnehmer rechtzeitig weitergebildet werden.",[
+["Welche Aufgaben übernimmt der Computer?","Einfache, sich wiederholende Aufgaben","Alle Aufgaben","Kreative Aufgaben","Keine","Einfache, sich wiederholende Aufgaben übernimmt der Computer।"],
+["Was entsteht gleichzeitig?","Neue Berufe","Weniger Wissen","Mehr Freizeit für alle","Keine Veränderungen","Gleichzeitig entstehen neue Berufe।"],
+["Was betonen Experten?","Arbeitnehmer müssen weitergebildet werden","Technik ist gefährlich","Alle verlieren ihre Arbeit","Computer sind zu teuer","Ob Arbeitnehmer rechtzeitig weitergebildet werden — এটাই মূল প্রশ্ন।"]]],
+["Wohnen in der Stadt","Die Mieten in großen Städten steigen seit Jahren. Viele junge Menschen können sich keine Wohnung mehr in der Innenstadt leisten und ziehen an den Stadtrand. Dort sind die Mieten niedriger, aber die Wege zur Arbeit werden länger. Städte versuchen, mehr Wohnungen zu bauen, doch das dauert lange.",[
+["Warum ziehen junge Menschen an den Stadtrand?","Die Mieten in der Innenstadt sind zu hoch","Dort ist es schöner","Sie arbeiten dort","Es gibt mehr Schulen","Sie können sich keine Wohnung in der Innenstadt leisten।"],
+["Welchen Nachteil hat der Stadtrand?","Längere Wege zur Arbeit","Höhere Mieten","Weniger Natur","Mehr Lärm","Die Wege zur Arbeit werden länger।"],
+["Was versuchen die Städte?","Mehr Wohnungen zu bauen","Mieten zu erhöhen","Autos zu verbieten","Weniger zu bauen","Städte versuchen, mehr Wohnungen zu bauen।"]]],
+["Ehrenamtliches Engagement","Millionen Menschen in Deutschland engagieren sich ehrenamtlich, zum Beispiel in Sportvereinen, bei der Feuerwehr oder in der Flüchtlingshilfe. Sie bekommen kein Geld, aber sie sagen, dass die Arbeit sie glücklich macht. Studien zeigen: Wer anderen hilft, fühlt sich selbst gesünder und zufriedener.",[
+["Was bedeutet ehrenamtlich?","Ohne Bezahlung helfen","Für viel Geld arbeiten","Nur am Wochenende arbeiten","Im Büro arbeiten","Ehrenamtlich = বেতন ছাড়া স্বেচ্ছায় কাজ।"],
+["Wo engagieren sich Menschen zum Beispiel?","In Sportvereinen und bei der Feuerwehr","Nur in Firmen","Nur in Schulen","Nirgends","Zum Beispiel in Sportvereinen, bei der Feuerwehr।"],
+["Was zeigen Studien?","Helfen macht gesünder und zufriedener","Helfen macht müde","Helfen ist teuer","Helfen ist verboten","Wer anderen hilft, fühlt sich gesünder und zufriedener।"]]],
+["Gesunde Ernährung im Alter","Mit zunehmendem Alter verändert sich der Körper. Ältere Menschen brauchen weniger Kalorien, aber weiterhin viele Vitamine und Eiweiß. Besonders wichtig ist es, genug zu trinken, weil das Durstgefühl im Alter schwächer wird. Pflegekräfte sollten deshalb regelmäßig Getränke anbieten und darauf achten, dass die Bewohner wirklich trinken.",[
+["Was brauchen ältere Menschen weiterhin?","Vitamine und Eiweiß","Mehr Kalorien","Mehr Zucker","Weniger Wasser","Weiterhin viele Vitamine und Eiweiß।"],
+["Warum ist Trinken im Alter besonders wichtig?","Das Durstgefühl wird schwächer","Wasser ist teuer","Ältere Menschen schwitzen mehr","Getränke sind gesund nie","Das Durstgefühl wird im Alter schwächer।"],
+["Was sollten Pflegekräfte tun?","Regelmäßig Getränke anbieten","Weniger Essen geben","Die Bewohner allein lassen","Nur Kaffee geben","Pflegekräfte sollten regelmäßig Getränke anbieten।"]]]
+];
+DATA.B2.dialogue=[
+["— Wie sehen Sie die Entwicklung in der Pflege?\n— ___","Ich denke, ohne Fachkräfte aus dem Ausland wird es schwierig.","Die Entwicklung war gestern schön.","Ich sehe nichts.","Guten Appetit!","মতামত চাইলে যুক্তিসহ উত্তর দেওয়া হয়।"],
+["— Könnten Sie Ihren Standpunkt genauer erläutern?\n— ___","Gern. Mein Hauptargument ist die fehlende Zeit.","Mein Standpunkt steht hier.","Ich erläutere gestern.","Auf Wiedersehen!","ব্যাখ্যা চাইলে মূল যুক্তি তুলে ধরতে হয়।"],
+["— Ich bin da anderer Meinung.\n— ___","Das respektiere ich. Was spricht aus Ihrer Sicht dagegen?","Sie haben immer Unrecht.","Meinung ist verboten.","Gute Nacht!","ভিন্নমতে সম্মান দেখিয়ে যুক্তি জানতে চাওয়া ভদ্রতা।"],
+["— Die Frist endet am Freitag.\n— ___","Dann müssen wir die Unterlagen bis Donnerstag einreichen.","Die Frist ist schön.","Freitag ist ein Tag.","Viel Spaß!","সময়সীমা থাকলে আগেই জমা দেওয়ার পরিকল্পনা করতে হয়।"],
+["— Der Patient verweigert die Behandlung.\n— ___","Wir müssen seinen Willen respektieren und alles dokumentieren.","Dann zwingen wir ihn.","Die Behandlung ist teuer.","Guten Appetit!","রোগীর ইচ্ছাকে সম্মান ও নথিভুক্ত করা জরুরি।"],
+["— Haben Sie Erfahrung mit Schichtarbeit?\n— ___","Ja, ich habe zwei Jahre im Nachtdienst gearbeitet.","Schichtarbeit ist schön gestern.","Nein, ich schlafe immer.","Viel Erfolg nie!","সাক্ষাৎকারে অভিজ্ঞতার কথা বলতে হয়।"],
+["— Die Kosten sind deutlich gestiegen.\n— ___","Wir sollten prüfen, wo wir sparen können.","Kosten sind immer schön.","Geld ist unwichtig nie.","Herzlichen Glückwunsch!","খরচ বাড়লে সাশ্রয়ের উপায় খুঁজতে হয়।"],
+["— Ich schlage vor, wir vertagen die Entscheidung.\n— ___","Einverstanden, aber nur bis nächste Woche.","Entscheidung ist verboten.","Ich vertage gestern.","Gute Reise!","প্রস্তাবে শর্তসহ সম্মতি দেওয়া যায়।"],
+["— Wie gehen Sie mit Stress um?\n— ___","Ich plane meine Aufgaben und mache regelmäßige Pausen.","Stress ist schön.","Ich arbeite ohne Pause nie.","Auf Wiedersehen!","চাপ সামলানোর কৌশল বলতে হয়।"],
+["— Die Studie belegt einen klaren Zusammenhang.\n— ___","Trotzdem sollten wir die Ergebnisse kritisch prüfen.","Studien sind immer falsch.","Zusammenhang ist lang.","Guten Appetit!","গবেষণার ফলও সমালোচনামূলকভাবে যাচাই করা উচিত।"],
+["— Es tut mir leid, aber das ist nicht meine Zuständigkeit.\n— ___","Verstehe. An wen kann ich mich stattdessen wenden?","Dann machen Sie es trotzdem.","Zuständigkeit ist schön.","Gute Nacht!","দায়িত্বের বাইরে হলে সঠিক ব্যক্তির খোঁজ করতে হয়।"],
+["— Wir müssen die Qualität der Betreuung verbessern.\n— ___","Dafür brauchen wir mehr Personal und bessere Ausbildung.","Qualität ist unwichtig.","Betreuung ist teuer nie.","Viel Spaß!","মান উন্নত করতে কর্মী ও প্রশিক্ষণ দরকার।"],
+["— Darf ich Sie um eine Rückmeldung bitten?\n— ___","Selbstverständlich. Ihre Arbeit war sehr sorgfältig.","Rückmeldung ist verboten.","Ich melde gestern zurück.","Auf Wiedersehen nie!","ফিডব্যাক চাইলে গঠনমূলক মতামত দেওয়া হয়।"],
+["— Der Antrag wurde leider abgelehnt.\n— ___","Dann legen wir Widerspruch ein und prüfen die Begründung.","Antrag ist schön.","Ablehnung ist gut nie.","Herzlichen Glückwunsch!","আবেদন বাতিল হলে আপত্তি জানানো যায়।"],
+["— Wie schätzen Sie die Lage ein?\n— ___","Sie ist ernst, aber nicht hoffnungslos.","Lage ist ein Wort.","Ich schätze gestern.","Guten Appetit!","পরিস্থিতি মূল্যায়নে ভারসাম্যপূর্ণ উত্তর।"],
+["— Ich danke Ihnen für das ausführliche Gespräch.\n— ___","Gern geschehen. Ich wünsche Ihnen viel Erfolg.","Gespräch ist lang nie.","Danke gleichfalls gestern.","Gute Besserung!","সাক্ষাৎকার শেষে শুভকামনা জানানো হয়।"]
+];
+</script>
+<script>
+/* Synonyms / near-synonyms: [word, near-synonym, Bengali note] */
+DATA.A1.synonyms=[["sehen","schauen","দেখা"],["sprechen","reden","কথা বলা"],["machen","tun","করা"],
+["schön","hübsch","সুন্দর"],["glücklich","froh","খুশি"],["schnell","rasch","দ্রুত"],["oft","häufig","প্রায়ই"],
+["vielleicht","möglicherweise","হয়তো"],["wirklich","tatsächlich","সত্যিই"],["zusammen","gemeinsam","একসাথে"],
+["beginnen","anfangen","শুরু করা"],["bekommen","erhalten","পাওয়া"],["brauchen","benötigen","প্রয়োজন হওয়া"],
+["helfen","unterstützen","সাহায্য করা"],["wohnen","leben","বাস করা"],["kaufen","einkaufen","কেনা"]];
+DATA.A2.synonyms=[["beginnen","anfangen","শুরু করা"],["bekommen","erhalten","পাওয়া"],["benutzen","verwenden","ব্যবহার করা"],
+["brauchen","benötigen","প্রয়োজন হওয়া"],["erzählen","berichten","বর্ণনা করা"],["helfen","unterstützen","সাহায্য করা"],
+["zeigen","präsentieren","দেখানো"],["denken","glauben","ভাবা / বিশ্বাস করা"],["wohnen","leben","বাস করা"],
+["reisen","unterwegs sein","ভ্রমণ করা"],["fragen","sich erkundigen","জিজ্ঞেস করা"],["antworten","erwidern","উত্তর দেওয়া"],
+["wichtig","bedeutsam","গুরুত্বপূর্ণ"],["schwer","schwierig","কঠিন"],["leicht","einfach","সহজ"],["sofort","gleich","সঙ্গে সঙ্গে"]];
+DATA.B1.synonyms=[["erhalten","bekommen","পাওয়া"],["verwenden","benutzen","ব্যবহার করা"],["benötigen","brauchen","প্রয়োজন হওয়া"],
+["unterstützen","helfen","সহায়তা করা"],["erklären","erläutern","ব্যাখ্যা করা"],["teilnehmen","mitmachen","অংশ নেওয়া"],
+["Meinung","Ansicht","মতামত"],["Grund","Ursache","কারণ"],["Ziel","Absicht","লক্ষ্য / উদ্দেশ্য"],["Fehler","Irrtum","ভুল"],
+["Erfolg","Gelingen","সাফল্য"],["wichtig","bedeutsam","গুরুত্বপূর্ণ"],["ungefähr","etwa","প্রায়"],["besonders","vor allem","বিশেষ করে"],
+["trotzdem","dennoch","তবুও"],["deshalb","daher","তাই / সেই কারণে"]];
+DATA.B2.synonyms=[["jedoch","aber","তবে / কিন্তু"],["dennoch","trotzdem","তবুও"],["außerdem","zudem","এছাড়াও"],
+["beispielsweise","zum Beispiel","উদাহরণস্বরূপ"],["folglich","deshalb","ফলস্বরূপ / তাই"],["hinsichtlich","bezüglich","সম্পর্কে / বিষয়ে"],
+["aufgrund","wegen","কারণে"],["erheblich","deutlich","উল্লেখযোগ্যভাবে"],["wesentlich","entscheidend","অপরিহার্য / নির্ণায়ক"],
+["insbesondere","vor allem","বিশেষত"],["fördern","unterstützen","এগিয়ে নেওয়া / সহায়তা করা"],
+["gewährleisten","sicherstellen","নিশ্চিত করা"],["berücksichtigen","beachten","বিবেচনা করা"],
+["vermeiden","unterlassen","এড়িয়ে চলা"],["durchführen","ausführen","সম্পন্ন করা"],["feststellen","erkennen","লক্ষ করা / বুঝতে পারা"]];
+</script>
+<script>
+/* ================= Question generators =================
+   Bank size per level (variants): vocab meaning+reverse+article+plural+singular
+   (~5 per noun) + verb forms + grammar + reading + dialogue = 500+ questions
+   = 1000+ marks of questions. Each exam draws 50 at random, options shuffled. */
+var SECTION_BN={Wortschatz:"শব্দভান্ডার",Grammatik:"ব্যাকরণ",Lesen:"পড়া বোঝা",Alltag:"দৈনন্দিন কথা"};
+
+function genVocab(level){
+  var d=DATA[level], qs=[], pool=shuffle(d.vocab);
+  var allBn=d.vocab.map(function(v){return v[1];});
+  var allDe=d.vocab.map(function(v){return v[2]+" "+v[0];});
+  var used=0;
+  pool.slice(0,5).forEach(function(v){
+    qs.push(makeQ("Wortschatz","জার্মান শব্দের সঠিক বাংলা অর্থ বেছে নিন।","„"+v[0]+"“ — অর্থ কী?",v[1],
+      pickDistractors(allBn,v[1],3),v[2]+" "+v[0]+" = "+v[1]+"।"));
+  });
+  pool.slice(5,9).forEach(function(v){
+    var correct=v[2]+" "+v[0];
+    qs.push(makeQ("Wortschatz","বাংলা অর্থের সঠিক জার্মান শব্দ বেছে নিন (আর্টিকেলসহ)।","„"+v[1]+"“ — জার্মান কোনটি?",correct,
+      pickDistractors(allDe,correct,3),v[1]+" = "+correct+"।"));
+  });
+  var nouns=pool.slice(9).filter(function(v){return v[3];});
+  nouns.slice(0,2).forEach(function(v){
+    if(Math.random()<0.5){
+      qs.push(makeQ("Wortschatz","সঠিক আর্টিকেল (Nominativ) বেছে নিন।","___ "+v[0]+" ("+v[1]+")",v[2],
+        ["der","die","das","des"].filter(function(a){return a!==v[2];}),
+        "সঠিক হলো "+v[2]+" "+v[0]+"। আর্টিকেল শব্দের সঙ্গেই মুখস্থ করুন।"));
+    }else{
+      qs.push(makeQ("Wortschatz","কোনটি সঠিক? আর্টিকেলসহ শব্দটি বেছে নিন।","„"+v[1]+"“ — সঠিক রূপ কোনটি?",v[2]+" "+v[0],
+        ["der","die","das","des"].filter(function(a){return a!==v[2];})
+          .map(function(a){return a+" "+v[0];}),
+        "সঠিক হলো "+v[2]+" "+v[0]+"।"));
+    }
+  });
+  var allPlural=d.vocab.filter(function(v){return v[3];}).map(function(v){return v[3];});
+  nouns.slice(2,4).forEach(function(v){
+    if(Math.random()<0.5){
+      qs.push(makeQ("Wortschatz","সঠিক বহুবচন (Plural) বেছে নিন।","„"+v[2]+" "+v[0]+"“ — বহুবচন কোনটি?",v[3],
+        pickDistractors(allPlural,v[3],3),v[2]+" "+v[0]+" → die "+v[3]+" (বহুবচনে সবসময় die)।"));
+    }else{
+      var correct=v[2]+" "+v[0];
+      qs.push(makeQ("Wortschatz","বহুবচন থেকে একবচন বেছে নিন।","„die "+v[3]+"“ — একবচন কোনটি?",correct,
+        pickDistractors(allDe,correct,3),"die "+v[3]+" → একবচনে "+correct+"।"));
+    }
+  });
+  if(Math.random()<0.5){
+    var opp=sample(d.opposites,1)[0], oppPool=[];
+    d.opposites.forEach(function(p){oppPool.push(p[0]);oppPool.push(p[1]);});
+    qs.push(makeQ("Wortschatz","বিপরীত শব্দ বেছে নিন।","„"+opp[0]+"“ — বিপরীত শব্দ কোনটি?",opp[1],
+      pickDistractors(oppPool.filter(function(x){return x!==opp[0];}),opp[1],3),
+      opp[2]+"।"));
+  }else{
+    var syn=sample(d.synonyms,1)[0], synPool=[];
+    d.synonyms.forEach(function(p){synPool.push(p[0]);synPool.push(p[1]);});
+    qs.push(makeQ("Wortschatz","কাছাকাছি অর্থের শব্দ বেছে নিন।","„"+syn[0]+"“ — কাছাকাছি অর্থ কোনটি?",syn[1],
+      pickDistractors(synPool.filter(function(x){return x!==syn[0];}),syn[1],3),
+      syn[0]+" ≈ "+syn[1]+" ("+syn[2]+")।"));
+  }
+  return shuffle(qs);
+}
+
+function genVerbQuestions(level){
+  var d=DATA[level], qs=[];
+  if(level==="A1"){
+    var pronouns=[["ich",1],["du",2],["er/sie",3],["wir",4],["ihr",5]];
+    sample(d.verbs,9).forEach(function(v){
+      var p=sample(pronouns,1)[0], correct=v[p[1]];
+      var forms=[v[1],v[2],v[3],v[4],v[5],v[0]];
+      qs.push(makeQ("Grammatik","সঠিক ক্রিয়ারূপ বেছে নিন।","„"+v[0]+"“ ("+v[6]+") — "+p[0]+" ___",correct,
+        pickDistractors(forms,correct,3),p[0]+"-এর সঙ্গে "+v[0]+" → "+correct+"।"));
+    });
+  }else if(level==="A2"){
+    var allPart=d.verbs.map(function(v){return v[1];});
+    sample(d.verbs,9).forEach(function(v,i){
+      if(i%2===0){
+        qs.push(makeQ("Grammatik","Perfekt কালের Partizip II বেছে নিন।","„"+v[0]+"“ ("+v[3]+") — Partizip II কোনটি?",v[1],
+          pickDistractors(allPart,v[1],3),v[0]+" → "+v[1]+" (সাহায্যকারী ক্রিয়া: "+v[2]+")।"));
+      }else{
+        var correct=(v[2]==="sein")?"bin":"habe";
+        var why=(v[2]==="sein")
+          ? v[0]+" গতি/অবস্থার পরিবর্তন বোঝায়, তাই Perfekt-এ sein: ich bin "+v[1]+"।"
+          : v[0]+"-এর Perfekt-এ haben বসে: ich habe "+v[1]+"।";
+        qs.push(makeQ("Grammatik","Perfekt-এ সঠিক সাহায্যকারী ক্রিয়া বেছে নিন।","„"+v[0]+"“ ("+v[3]+") — Ich ___ "+v[1]+".",correct,
+          ["habe","bin","hat","ist"].filter(function(a){return a!==correct;}),why));
+      }
+    });
+  }else{
+    sample(d.verbDrills,9).forEach(function(g){
+      qs.push(makeQ("Grammatik","শূন্যস্থানে সঠিক শব্দ বেছে নিন।",g[0],g[1],[g[2],g[3],g[4]],g[5]));
+    });
+  }
+  return qs;
+}
+
+function buildExam(level){
+  var d=DATA[level], qs=[];
+  qs=qs.concat(genVocab(level));                                   /* 14 */
+  qs=qs.concat(shuffle(genVerbQuestions(level)
+    .concat(sample(d.grammar,9).map(function(g){
+      return makeQ("Grammatik","শূন্যস্থানে সঠিক শব্দ বেছে নিন।",g[0],g[1],[g[2],g[3],g[4]],g[5]);
+    }))));                                                          /* 18 */
+  sample(d.reading,4).forEach(function(p){                          /* 12 */
+    p[2].forEach(function(g){
+      qs.push(makeQ("Lesen","লেখাটি পড়ে সঠিক উত্তর বেছে নিন।",g[0],g[1],[g[2],g[3],g[4]],g[5],[p[0],p[1]]));
+    });
+  });
+  sample(d.dialogue,6).forEach(function(g){                         /* 6 */
+    qs.push(makeQ("Alltag","পরিস্থিতি অনুযায়ী সবচেয়ে মানানসই জবাব বেছে নিন।",g[0],g[1],[g[2],g[3],g[4]],g[5]));
+  });
+  return qs; /* 50 questions x 2 marks = 100 */
+}
+
+/* ================= App state ================= */
+var selectedLevel="A1", exam=null, timerId=null;
+var $=function(id){return document.getElementById(id);};
+
+function toast(msg){
+  var t=$("toast"); t.textContent=msg; t.classList.add("show");
+  setTimeout(function(){t.classList.remove("show");},2600);
+}
+function showView(name){
+  ["homeView","examView","resultView"].forEach(function(v){
+    $(v).classList.toggle("hidden",v!==name);
+  });
+  window.scrollTo(0,0);
+}
+
+/* ---- Home: level cards ---- */
+function renderLevels(){
+  var grid=$("levelGrid"); grid.innerHTML="";
+  ["A1","A2","B1","B2"].forEach(function(lv){
+    var d=DATA[lv], btn=document.createElement("button");
+    btn.className="level-card"+(lv===selectedLevel?" selected":"");
+    btn.setAttribute("aria-pressed",lv===selectedLevel?"true":"false");
+    btn.innerHTML='<div class="level-check">'+(lv===selectedLevel?"✓":"")+'</div>'+
+      '<div class="lv">'+lv+'</div><div class="lv-name">'+esc(d.name)+'</div>'+
+      '<p>'+esc(d.desc)+'</p>'+
+      '<div class="meta"><span>৫০ প্রশ্ন</span><span>১০০ নম্বর</span><span>⏱️ '+bn(d.timeMin)+' মিনিট</span></div>';
+    btn.onclick=function(){selectedLevel=lv;renderLevels();};
+    grid.appendChild(btn);
+  });
+  var d=DATA[selectedLevel];
+  $("startTitle").textContent=selectedLevel+" ("+d.name+") — পরীক্ষা শুরু করুন";
+  $("startDetail").textContent="৫০টি প্রশ্ন, প্রতিটি ২ নম্বর, মোট ১০০। সময় "+bn(d.timeMin)+" মিনিট। "+
+    "৫০০+ প্রশ্নের ব্যাংক থেকে প্রতিবার নতুন সেট আসবে। এই কঠিন টেস্টে ৬০% বা বেশি পেলেই বুঝবেন আপনি আসল পরীক্ষায় ৮০–৯০ পাওয়ার মতো তৈরি।";
+  $("topicChips").innerHTML=d.topics.map(function(t){return "<span>"+esc(t)+"</span>";}).join("");
+}
+
+/* ---- Exam ---- */
+function startExam(){
+  var name=$("nameInput").value.trim()||"শিক্ষার্থী";
+  exam={
+    level:selectedLevel, name:name, questions:buildExam(selectedLevel),
+    answers:new Array(50).fill(null), flags:new Array(50).fill(false),
+    current:0, startAt:Date.now(), durationSec:DATA[selectedLevel].timeMin*60,
+    finished:false
+  };
+  $("examLevelLabel").textContent=selectedLevel;
+  showView("examView");
+  renderQuestion(); tickTimer();
+  clearInterval(timerId); timerId=setInterval(tickTimer,500);
+}
+function remainingSec(){
+  return Math.max(0,exam.durationSec-Math.floor((Date.now()-exam.startAt)/1000));
+}
+function tickTimer(){
+  if(!exam||exam.finished)return;
+  var s=remainingSec(), mm=Math.floor(s/60), ss=s%60;
+  var el=$("timer");
+  el.textContent="⏱️ "+bn(String(mm).padStart(2,"0"))+":"+bn(String(ss).padStart(2,"0"));
+  el.classList.toggle("low",s<=300);
+  if(s<=0){toast("সময় শেষ! পরীক্ষা জমা হয়ে গেছে।");finishExam();}
+}
+function answeredCount(){return exam.answers.filter(function(a){return a!==null;}).length;}
+
+function renderQuestion(){
+  var i=exam.current, q=exam.questions[i];
+  var html='<div class="q-tags">'+
+    '<span class="q-tag">'+esc(q.section)+' • '+esc(SECTION_BN[q.section])+'</span>'+
+    '<span class="q-tag plain">প্রশ্ন '+bn(i+1)+' / ৫০</span>'+
+    '<span class="q-tag plain">২ নম্বর</span></div>';
+  if(q.passageText){
+    html+='<div class="passage"><h4>📖 '+esc(q.passageTitle)+'</h4><p>'+esc(q.passageText)+'</p></div>';
+  }
+  html+='<p class="q-instruction">'+esc(q.instruction)+'</p>';
+  html+='<p class="q-stem">'+esc(q.stem).replace(/\n/g,"<br>")+'</p>';
+  html+='<div class="options">';
+  q.options.forEach(function(opt,oi){
+    html+='<button class="opt'+(exam.answers[i]===oi?" chosen":"")+'" data-opt="'+oi+'">'+
+      '<span class="letter">'+"ABCD"[oi]+'</span><span>'+esc(opt)+'</span></button>';
+  });
+  html+='</div>';
+  html+='<div class="q-nav">'+
+    '<button class="btn-light" id="prevBtn" '+(i===0?"disabled style='opacity:.45'":"")+'>← আগের প্রশ্ন</button>'+
+    '<button class="btn-flag'+(exam.flags[i]?" on":"")+'" id="flagBtn">⚑ '+(exam.flags[i]?"চিহ্ন তুলুন":"পরে দেখব")+'</button>'+
+    '<div class="spacer"></div>'+
+    (i<49
+      ? '<button class="btn-light" id="nextBtn">পরের প্রশ্ন →</button>'
+      : '<button class="btn-submit" id="lastSubmitBtn">জমা দিন ✓</button>')+
+    '</div>';
+  $("qCard").innerHTML=html;
+  Array.prototype.forEach.call(document.querySelectorAll(".opt"),function(b){
+    b.onclick=function(){
+      exam.answers[i]=+b.getAttribute("data-opt");
+      renderQuestion();
+    };
+  });
+  if($("prevBtn"))$("prevBtn").onclick=function(){if(exam.current>0){exam.current--;renderQuestion();}};
+  if($("nextBtn"))$("nextBtn").onclick=function(){if(exam.current<49){exam.current++;renderQuestion();}};
+  if($("lastSubmitBtn"))$("lastSubmitBtn").onclick=confirmSubmit;
+  $("flagBtn").onclick=function(){exam.flags[i]=!exam.flags[i];renderQuestion();};
+  renderPalette();
+}
+function renderPalette(){
+  var grid=$("paletteGrid"); grid.innerHTML="";
+  exam.questions.forEach(function(q,i){
+    var b=document.createElement("button");
+    b.className="pal-btn"+(exam.answers[i]!==null?" done":"")+
+      (i===exam.current?" current":"")+(exam.flags[i]?" flagged":"");
+    b.textContent=bn(i+1);
+    b.setAttribute("aria-label","প্রশ্ন "+bn(i+1));
+    b.onclick=function(){exam.current=i;renderQuestion();window.scrollTo(0,0);};
+    grid.appendChild(b);
+  });
+  var done=answeredCount();
+  $("answeredCount").textContent=bn(done)+" / ৫০ উত্তর দিয়েছেন";
+  $("progressFill").style.width=(done*2)+"%";
+}
+
+/* ---- Modal ---- */
+var modalAction=null;
+function openModal(title,text,yes,no,action){
+  $("modalTitle").textContent=title; $("modalText").textContent=text;
+  $("modalYes").textContent=yes; $("modalNo").textContent=no;
+  modalAction=action; $("modalBg").classList.add("open");
+}
+function closeModal(){$("modalBg").classList.remove("open");modalAction=null;}
+$("modalYes").onclick=function(){var a=modalAction;closeModal();if(a)a();};
+$("modalNo").onclick=closeModal;
+$("modalBg").addEventListener("click",function(e){if(e.target===this)closeModal();});
+
+function confirmSubmit(){
+  var done=answeredCount(), left=50-done;
+  var flagged=exam.flags.filter(Boolean).length;
+  var text="আপনি "+bn(done)+"টি প্রশ্নের উত্তর দিয়েছেন।"+
+    (left>0?" এখনো "+bn(left)+"টি বাকি আছে — সেগুলোতে ০ নম্বর পাবেন।":" সব প্রশ্নের উত্তর দেওয়া হয়েছে।")+
+    (flagged>0?" ⚑ চিহ্ন দেওয়া প্রশ্ন: "+bn(flagged)+"টি।":"")+
+    " জমা দিলে আর উত্তর বদলাতে পারবেন না।";
+  openModal("পরীক্ষা জমা দেবেন?",text,"হ্যাঁ, জমা দিন","আরো দেখি",finishExam);
+}
+$("submitBtn").onclick=confirmSubmit;
+$("quitBtn").onclick=function(){
+  openModal("পরীক্ষা ছেড়ে দেবেন?","এই পরীক্ষার উত্তরগুলো হারিয়ে যাবে। আবার শুরু করলে নতুন প্রশ্নের সেট আসবে।",
+    "হ্যাঁ, ছেড়ে দিন","পরীক্ষায় ফিরি",function(){
+      clearInterval(timerId); exam=null; showView("homeView");
+    });
+};
+
+/* ---- Result ---- */
+var lastResult=null;
+function finishExam(){
+  if(!exam||exam.finished)return;
+  exam.finished=true; clearInterval(timerId);
+  var correct=0, wrong=0, skipped=0, sections={};
+  ["Wortschatz","Grammatik","Lesen","Alltag"].forEach(function(s){sections[s]={got:0,total:0};});
+  exam.questions.forEach(function(q,i){
+    sections[q.section].total+=2;
+    if(exam.answers[i]===null)skipped++;
+    else if(exam.answers[i]===q.answer){correct++;sections[q.section].got+=2;}
+    else wrong++;
+  });
+  var score=correct*2;
+  var usedSec=Math.min(exam.durationSec,Math.floor((Date.now()-exam.startAt)/1000));
+  lastResult={level:exam.level,name:exam.name,score:score,correct:correct,
+    wrong:wrong,skipped:skipped,sections:sections,usedSec:usedSec,
+    questions:exam.questions,answers:exam.answers.slice()};
+  renderResult();
+  showView("resultView");
+}
+function verdictFor(score){
+  if(score>=90)return["অসাধারণ! 🌟","আপনি এই লেভেলের চেয়েও এগিয়ে আছেন। আসল পরীক্ষায় ৯০+ পাওয়া আপনার জন্য খুবই সম্ভব। পরের লেভেলের প্রস্তুতি শুরু করে দিন!"];
+  if(score>=75)return["খুব ভালো! 🎉","আপনি আসল পরীক্ষার জন্য পুরোপুরি তৈরি। এই কঠিন টেস্টে "+bn(score)+"% মানে আসল পরীক্ষায় ৮৫–৯৫ পাওয়ার মতো প্রস্তুতি। আত্মবিশ্বাস নিয়ে পরীক্ষা দিন।"];
+  if(score>=60)return["অভিনন্দন — আপনি তৈরি! ✅","এই কঠিন টেস্টে ৬০% বা বেশি মানেই আসল পরীক্ষায় ৮০–৯০ পাওয়ার মতো প্রস্তুতি। আপনি সেই মানদণ্ড পার করেছেন। এখন ভুলগুলো দেখে নিন, তারপর নিশ্চিন্তে আসল পরীক্ষার ফর্ম পূরণ করুন।"];
+  if(score>=50)return["প্রায় পৌঁছে গেছেন! 💪","আর মাত্র একটু বাকি। ৬০% পেলেই আপনি পরীক্ষার জন্য তৈরি বলে ধরা হবে। নিচের ভুলগুলোর ব্যাখ্যা পড়ুন, দুর্বল অংশটা অনুশীলন করুন, তারপর নতুন প্রশ্নে আবার পরীক্ষা দিন।"];
+  if(score>=40)return["ভিত্তি তৈরি হচ্ছে 🌱","আপনার ভিত্তি আছে, কিন্তু এখনো পরীক্ষার জন্য পুরোপুরি তৈরি নন। কোন অংশে কম নম্বর পেয়েছেন দেখুন, সেই অংশের PDF আবার পড়ুন, তারপর আবার টেস্ট দিন।"];
+  return["আবার শুরু থেকে গড়ুন 📚","হতাশ হবেন না — সবাই এখান থেকেই শুরু করে। এই লেভেলের শব্দ আর ব্যাকরণের PDF ধরে ধরে পড়ুন, প্রতিদিন অল্প অল্প অনুশীলন করুন, তারপর আবার এই টেস্ট দিন। ৬০% পেলেই বুঝবেন আপনি তৈরি।"];
+}
+function renderResult(){
+  var r=lastResult, v=verdictFor(r.score);
+  $("resultNamaskar").textContent="নমস্কার, "+r.name+" 🙏 — "+r.level+" পরীক্ষার ফলাফল";
+  $("scoreNum").textContent=bn(r.score);
+  var arc=$("scoreArc"), circ=540.4;
+  arc.style.transition="none"; arc.style.strokeDashoffset=circ;
+  setTimeout(function(){
+    arc.style.transition="stroke-dashoffset 1.1s ease";
+    arc.style.strokeDashoffset=circ*(1-r.score/100);
+  },60);
+  $("verdictTitle").textContent=v[0];
+  $("verdictSub").textContent=v[1];
+  var mm=Math.floor(r.usedSec/60), ss=r.usedSec%60;
+  var meta=[
+    "লেভেল: "+r.level,
+    "✓ সঠিক: "+bn(r.correct)+"টি",
+    "✗ ভুল: "+bn(r.wrong)+"টি",
+    "— বাদ: "+bn(r.skipped)+"টি",
+    "⏱️ সময়: "+bn(mm)+" মিনিট "+bn(ss)+" সেকেন্ড"
+  ];
+  $("resultMeta").innerHTML=meta.map(function(m){
+    return '<span class="stat" style="padding:10px 14px"><span style="font-size:15px;color:var(--ink)">'+esc(m)+"</span></span>";
+  }).join("");
+  var rows="";
+  ["Wortschatz","Grammatik","Lesen","Alltag"].forEach(function(s){
+    var sec=r.sections[s], pct=sec.total?Math.round(sec.got/sec.total*100):0;
+    rows+='<div class="bd-row"><div class="bd-name">'+s+'<br><small style="color:var(--muted)">'+SECTION_BN[s]+'</small></div>'+
+      '<div class="bd-bar"><div class="bd-fill" style="width:'+pct+'%"></div></div>'+
+      '<div class="bd-score">'+bn(sec.got)+' / '+bn(sec.total)+'</div></div>';
+  });
+  $("breakdownRows").innerHTML=rows;
+  var bands=[[0,39,"আবার পড়ুন"],[40,49,"ভিত্তি হচ্ছে"],[50,59,"প্রায় তৈরি"],[60,74,"তৈরি ✅"],[75,100,"খুব ভালো 🌟"]];
+  $("scaleRow").innerHTML=bands.map(function(b){
+    var hit=r.score>=b[0]&&r.score<=b[1];
+    return '<div class="'+(hit?"hit":"")+'"><b>'+bn(b[0])+"–"+bn(b[1])+'</b>'+b[2]+(hit?" ← আপনি":"")+"</div>";
+  }).join("");
+  setFilter("all");
+}
+function setFilter(f){
+  Array.prototype.forEach.call(document.querySelectorAll(".filter-btn"),function(b){
+    b.classList.toggle("on",b.getAttribute("data-filter")===f);
+  });
+  renderReview(f);
+}
+function renderReview(filter){
+  var r=lastResult, html="", shown=0;
+  r.questions.forEach(function(q,i){
+    var a=r.answers[i];
+    var state=a===null?"skipped":(a===q.answer?"correct":"wrong");
+    if(filter!=="all"&&filter!==state)return;
+    shown++;
+    var badge=state==="correct"?'<span class="r-badge ok">✓ সঠিক +২</span>'
+      :state==="wrong"?'<span class="r-badge bad">✗ ভুল</span>'
+      :'<span class="r-badge skip">— বাদ দিয়েছেন</span>';
+    html+='<div class="review-item"><div class="r-head">'+badge+
+      '<span class="r-sec">প্রশ্ন '+bn(i+1)+" • "+esc(q.section)+" ("+esc(SECTION_BN[q.section])+")</span></div>";
+    if(q.passageText)html+='<div class="r-passage">📖 '+esc(q.passageTitle)+"\n"+esc(q.passageText)+"</div>";
+    html+='<p class="r-q">'+esc(q.stem).replace(/\n/g,"<br>")+"</p>";
+    html+='<div class="r-ans">';
+    if(state==="wrong")html+='আপনার উত্তর: <span class="wrong">'+esc(q.options[a])+"</span><br>";
+    html+='সঠিক উত্তর: <span class="correct">'+esc(q.options[q.answer])+"</span></div>";
+    if(q.explanation)html+='<div class="r-exp">💡 '+esc(q.explanation)+"</div>";
+    html+="</div>";
+  });
+  $("reviewList").innerHTML=shown?html:
+    '<p style="text-align:center;color:var(--muted);padding:26px 0">এই তালিকায় কোনো প্রশ্ন নেই। 🎉</p>';
+}
+Array.prototype.forEach.call(document.querySelectorAll(".filter-btn"),function(b){
+  b.onclick=function(){setFilter(b.getAttribute("data-filter"));};
+});
+$("retakeBtn").onclick=function(){
+  selectedLevel=lastResult.level;
+  $("nameInput").value=lastResult.name==="শিক্ষার্থী"?"":lastResult.name;
+  startExam();
+  toast("নতুন প্রশ্নের সেট তৈরি — শুভকামনা! 🙏");
+};
+$("changeLevelBtn").onclick=function(){renderLevels();showView("homeView");};
+$("copyBtn").onclick=function(){
+  var r=lastResult;
+  var text="🇩🇪 Bengal2Germany জার্মান পরীক্ষা টেস্ট\n"+
+    "নাম: "+r.name+"\nলেভেল: "+r.level+"\n"+
+    "নম্বর: "+r.score+"/100 ("+r.score+"%)\n"+
+    "সঠিক: "+r.correct+"টি, ভুল: "+r.wrong+"টি, বাদ: "+r.skipped+"টি\n"+
+    (r.score>=60?"✅ এই কঠিন টেস্টে ৬০%+ — আসল পরীক্ষায় ৮০–৯০ পাওয়ার মতো তৈরি!":"লক্ষ্য: এই টেস্টে ৬০% = আসল পরীক্ষার জন্য তৈরি।")+
+    "\nসম্পূর্ণ FREE — Bengal2Germany (Sourav Mandal) 🙏";
+  function done(){toast("ফলাফল কপি হয়েছে 📋");}
+  if(navigator.clipboard&&navigator.clipboard.writeText){
+    navigator.clipboard.writeText(text).then(done,function(){fallbackCopy(text);done();});
+  }else{fallbackCopy(text);done();}
+};
+function fallbackCopy(text){
+  var ta=document.createElement("textarea");
+  ta.value=text; ta.style.position="fixed"; ta.style.opacity="0";
+  document.body.appendChild(ta); ta.select();
+  try{document.execCommand("copy");}catch(e){}
+  document.body.removeChild(ta);
+}
+$("startBtn").onclick=startExam;
+document.addEventListener("keydown",function(e){
+  if(!exam||exam.finished||$("examView").classList.contains("hidden"))return;
+  if(!$("modalBg").classList.contains("open")){
+    if(e.key>="1"&&e.key<="4"){exam.answers[exam.current]=+e.key-1;renderQuestion();}
+    else if(e.key==="ArrowRight"&&exam.current<49){exam.current++;renderQuestion();}
+    else if(e.key==="ArrowLeft"&&exam.current>0){exam.current--;renderQuestion();}
+  }
+});
+renderLevels();
+</script>
+</body>
+</html>
